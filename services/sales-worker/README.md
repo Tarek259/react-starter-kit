@@ -12,3 +12,13 @@ The test bundles the Worker and starts Miniflare with a registry D1 and two tena
 The registry stores hashes of opaque session tokens. The test seeds synthetic tokens. A production login and installation flow must securely issue and revoke sessions. Bindings are resolved from the trusted registry and an explicit allowlist. New bindings currently require deployment configuration.
 
 The quote endpoint accepts a shipping estimate for local testing. Before live quotes, obtain shipping from the platform adapter and persist consent-bound actions with durable reconciliation. This Worker has no public installation, billing, production deployment configuration or live store credentials.
+
+## Knowledge pipeline
+
+POST text/plain to /v1/knowledge with a knowledge:write session. The Worker stores the source in R2 and queues indexing. The consumer splits text into chunks and stores them in the tenant database. POST a plain-text query to /v1/knowledge/search with knowledge:read. The local integration test exercises R2, Queues, indexing, search, deletion and tenant isolation.
+
+POST a document ID to /v1/knowledge/retry or /v1/knowledge/delete with knowledge:write. Deletion hides the document immediately and removes its source and chunks. Retry pending documents if enqueueing fails.
+
+Without AI and VECTORS bindings, search uses a bounded-result SQL substring query. With both configured, indexing and search use BGE-M3 embeddings and the store namespace in Vectorize. Existing documents indexed in lexical mode need reindexing before switching to vectors. Configure the Vectorize index dimensions to match the model. Semantic search and live Cloudflare bindings remain unverified in this local test. Vector entries from deleted documents are filtered out by the D1 document status; physical vector cleanup is still required before production.
+
+The worker currently supports text documents up to 32 KiB. PDF extraction, versioned updates, production session issuance, durable queue recovery and deployment configuration remain to be implemented.

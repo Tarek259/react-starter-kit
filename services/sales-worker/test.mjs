@@ -14,6 +14,9 @@ const bundle = await build({
 const runtime = new Miniflare({
   modules: true, script: bundle.outputFiles[0].text,
   compatibilityDate: "2025-01-01", d1Databases: ["REGISTRY", "TENANT_A", "TENANT_B"],
+  r2Buckets: ["KNOWLEDGE_BUCKET"],
+  queueProducers: { KNOWLEDGE_QUEUE: "knowledge" },
+  queueConsumers: { knowledge: { maxBatchTimeout: 0 } },
 });
 const hash = (token) => createHash("sha256").update(token).digest("hex");
 try {
@@ -47,6 +50,34 @@ try {
   });
   assert.equal((await (await quote("shirt-a")).json()).quote.total, 10500);
   assert.equal((await quote("shirt-b")).status, 400);
+  const writer = "w".repeat(32);
+  const reader = "r".repeat(32);
+  for (const [token, scope] of [[writer, "knowledge:write"], [reader, "knowledge:read"]]) {
+    await registry.prepare("INSERT INTO sessions VALUES (?, 'sa', ?, 0, ?)")
+      .bind(hash(token), Math.floor(Date.now() / 1000) + 300, scope).run();
+  }
+  const post = (path, token, body) => runtime.dispatchFetch("http://local" + path, {
+    method: "POST", headers: { Authorization: "Bearer " + token, "Content-Type": "text/plain" }, body,
+  });
+  const uploaded = await post("/v1/knowledge", writer, "Cotton shirts can be returned within 14 days.");
+  assert.equal(uploaded.status, 202);
+  assert.equal((await post("/v1/knowledge", reader, "forbidden")).status, 403);
+  let found = false;
+  for (let attempt = 0; attempt < 100; attempt++) {
+    const response = await post("/v1/knowledge/search", reader, "Cotton");
+    const body = await response.json();
+    if (body.results?.length) { found = true; break; }
+    await new Promise((resolve) => setTimeout(resolve, 100));
+  }
+  assert.equal(found, true, "queue must index the R2 document");
+  const documentId = (await uploaded.json()).document_id;
+  assert.equal((await post("/v1/knowledge/delete", writer, documentId)).status, 200);
+  assert.deepEqual((await (await post("/v1/knowledge/search", reader, "Cotton")).json()).results, []);
+  assert.equal((await post("/v1/knowledge/search", tokenB, "Cotton")).status, 403);
+  const readerB = "z".repeat(32);
+  await registry.prepare("INSERT INTO sessions VALUES (?, 'sb', ?, 0, 'knowledge:read')")
+    .bind(hash(readerB), Math.floor(Date.now() / 1000) + 300).run();
+  assert.deepEqual((await (await post("/v1/knowledge/search", readerB, "Cotton")).json()).results, []);
   await registry.prepare("UPDATE sessions SET revoked=1 WHERE token_hash=?").bind(hash(tokenA)).run();
   assert.equal((await get(tokenA)).status, 401);
   console.log("D1 Worker integration: authentication, tenant isolation, quotes and revocation passed");

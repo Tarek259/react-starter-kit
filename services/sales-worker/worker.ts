@@ -1,18 +1,8 @@
+import { indexKnowledge, manageKnowledge, searchKnowledge, tenantDatabase, uploadKnowledge } from "./knowledge.ts";
+import type { KnowledgeEnv, KnowledgeJob } from "./knowledge.ts";
 import { quoteBasket } from "../../kernel/basket.ts";
 
-interface Statement {
-  bind(...values: (string | number)[]): Statement;
-  first<T>(): Promise<T | null>;
-  all<T>(): Promise<{ results: T[] }>;
-}
-interface Database {
-  prepare(sql: string): Statement;
-}
-interface Environment {
-  REGISTRY: Database;
-  TENANT_A?: Database;
-  TENANT_B?: Database;
-}
+type Environment = KnowledgeEnv;
 interface Session {
   org_id: string;
   store_id: string;
@@ -36,10 +26,17 @@ async function hashToken(token: string) {
 }
 
 export default {
+  async queue(batch: { messages: { body: KnowledgeJob; ack(): void }[] }, env: Environment) {
+    for (const message of batch.messages) {
+      await indexKnowledge(env, message.body);
+      message.ack();
+    }
+  },
   async fetch(request: Request, env: Environment): Promise<Response> {
     const path = new URL(request.url).pathname;
     if (!((path === "/v1/catalog" && request.method === "GET") ||
-      (path === "/v1/quotes" && request.method === "POST"))) return reply("NOT_FOUND", 404);
+      (path === "/v1/quotes" && request.method === "POST") ||
+      (["/v1/knowledge", "/v1/knowledge/search", "/v1/knowledge/retry", "/v1/knowledge/delete"].includes(path) && request.method === "POST"))) return reply("NOT_FOUND", 404);
     const authorization = request.headers.get("Authorization");
     const token = authorization?.match(/^Bearer ([A-Za-z0-9_-]{32,128})$/)?.[1];
     if (!token) return reply("UNAUTHENTICATED", 401);
@@ -49,11 +46,21 @@ export default {
       "WHERE t.token_hash=? AND t.revoked=0 AND t.expires_at>? AND s.status='active' AND o.status='active'",
     ).bind(await hashToken(token), Math.floor(Date.now() / 1000)).first<Session>();
     if (!session) return reply("UNAUTHENTICATED", 401);
-    if (session.scope !== "catalog:read") return reply("SCOPE_DENIED", 403);
+    const requiredScope = path.startsWith("/v1/knowledge") && path !== "/v1/knowledge/search" ? "knowledge:write" :
+      path === "/v1/knowledge/search" ? "knowledge:read" : "catalog:read";
+    if (session.scope !== requiredScope) return reply("SCOPE_DENIED", 403);
     // Only configured bindings can be selected. The client never chooses a database.
-    const db = session.db_binding === "TENANT_A" ? env.TENANT_A :
-      session.db_binding === "TENANT_B" ? env.TENANT_B : undefined;
+    const db = tenantDatabase(env, session.db_binding);
     if (!db) return reply("TENANT_DATABASE_UNAVAILABLE", 503);
+    if (path === "/v1/knowledge/retry" || path === "/v1/knowledge/delete") {
+      return manageKnowledge(request, env, db, session, path.endsWith("/retry") ? "retry" : "delete");
+    }
+    if (path === "/v1/knowledge") return uploadKnowledge(request, env, session, db);
+    if (path === "/v1/knowledge/search") {
+      const query = (await request.text()).trim();
+      if (!query || query.length > 500) return reply("INVALID_INPUT", 400);
+      return Response.json({ status: "success", results: await searchKnowledge(env, db, session.store_id, query) });
+    }
     const { results } = await db.prepare(
       "SELECT sku, price, stock, active FROM catalog WHERE store_id=? ORDER BY sku",
     ).bind(session.store_id).all<Row>();
