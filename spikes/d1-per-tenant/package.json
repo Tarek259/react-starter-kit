@@ -1,0 +1,7 @@
+{
+  "name": "d1-per-tenant-spike",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node test.mjs" },
+  "devDependencies": { "miniflare": "^3" }
+}
