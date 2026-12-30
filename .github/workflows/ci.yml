@@ -97,6 +97,12 @@ jobs:
 
       - run: bun typecheck
 
+      - name: Check Sales Worker
+        run: |
+          npm --prefix services/sales-worker ci
+          npm --prefix services/sales-worker run typecheck
+          npm --prefix services/sales-worker test
+
       - run: bun run test -- --run
 
       # Not the API: Wrangler bundles `worker.ts` from source, and the container

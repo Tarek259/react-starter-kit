@@ -4,6 +4,7 @@ Run from this directory with Node 26:
 
 ~~~sh
 npm ci
+npm run typecheck
 npm test
 ~~~
 
@@ -19,6 +20,6 @@ POST text/plain to /v1/knowledge with a knowledge:write session. The Worker stor
 
 POST a document ID to /v1/knowledge/retry or /v1/knowledge/delete with knowledge:write. Deletion hides the document immediately and removes its source and chunks. Retry pending documents if enqueueing fails.
 
-Without AI and VECTORS bindings, search uses a bounded-result SQL substring query. With both configured, indexing and search use BGE-M3 embeddings and the store namespace in Vectorize. Existing documents indexed in lexical mode need reindexing before switching to vectors. Configure the Vectorize index dimensions to match the model. Semantic search and live Cloudflare bindings remain unverified in this local test. Vector entries from deleted documents are filtered out by the D1 document status; physical vector cleanup is still required before production.
+Without AI and VECTORS bindings, search uses a bounded-result SQL substring query. With both configured, indexing and search use BGE-M3 embeddings and the store namespace in Vectorize. Existing documents indexed in lexical mode need reindexing before switching to vectors. Configure the Vectorize index dimensions to match the model. Semantic search and live Cloudflare bindings remain unverified in this local test. Deletion tombstones the document in D1 and requests deletion of its vector IDs. A concurrent indexer checks the tombstone after writing and requests cleanup again. Vectorize mutations are asynchronous; monitor and reconcile deletion completion in production.
 
 The worker currently supports text documents up to 32 KiB. PDF extraction, versioned updates, production session issuance, durable queue recovery and deployment configuration remain to be implemented.

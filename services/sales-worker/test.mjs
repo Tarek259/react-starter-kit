@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { createHash } from "node:crypto";
+import { createHash, randomUUID } from "node:crypto";
 import { readFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { build } from "esbuild";
@@ -78,6 +78,50 @@ try {
   await registry.prepare("INSERT INTO sessions VALUES (?, 'sb', ?, 0, 'knowledge:read')")
     .bind(hash(readerB), Math.floor(Date.now() / 1000) + 300).run();
   assert.deepEqual((await (await post("/v1/knowledge/search", readerB, "Cotton")).json()).results, []);
+  const moduleBundle = await build({
+    entryPoints: [fileURLToPath(new URL("knowledge.ts", directory))],
+    bundle: true, write: false, format: "esm", platform: "browser",
+  });
+  const knowledge = await import("data:text/javascript;base64," + Buffer.from(moduleBundle.outputFiles[0].text).toString("base64"));
+  const bucket = await runtime.getR2Bucket("KNOWLEDGE_BUCKET");
+  const id = randomUUID();
+  const key = "test/" + id;
+  await bucket.put(key, "معلومات عن سياسة استرجاع الملابس خلال أربعة عشر يومًا");
+  await a.prepare("INSERT INTO knowledge_documents VALUES (?, 'sa', ?, 'pending')").bind(id, key).run();
+  const vectors = new Map();
+  let release;
+  let entered;
+  const waiting = new Promise((resolve) => { entered = resolve; });
+  const gate = new Promise((resolve) => { release = resolve; });
+  const env = {
+    REGISTRY: registry, TENANT_A: a, KNOWLEDGE_BUCKET: bucket,
+    KNOWLEDGE_QUEUE: { send: async () => {} },
+    AI: { run: async (_model, input) => ({ data: input.text.map(() => [1, 0]) }) },
+    VECTORS: {
+      upsert: async (rows) => { entered(); await gate; for (const row of rows) vectors.set(row.id, row); },
+      deleteByIds: async (ids) => { for (const vectorId of ids) vectors.delete(vectorId); },
+    },
+  };
+  const job = { org_id: "a", store_id: "sa", document_id: id };
+  const indexing = knowledge.indexKnowledge(env, job);
+  await waiting;
+  const deleted = await knowledge.manageKnowledge(
+    new Request("http://local", { method: "POST", body: id }), env, a, job, "delete",
+  );
+  assert.equal(deleted.status, 200);
+  release();
+  await indexing;
+  assert.equal(vectors.size, 0, "late vector upsert must be cleaned up");
+  assert.equal((await a.prepare("SELECT count(*) AS n FROM knowledge_chunks WHERE document_id=?").bind(id).first()).n, 0);
+  const oversized = new ReadableStream({
+    start(controller) { controller.enqueue(new Uint8Array(32769)); controller.close(); },
+  });
+  const tooLarge = await knowledge.uploadKnowledge(new Request("http://local", {
+    method: "POST", headers: { "Content-Type": "text/plain" }, body: oversized, duplex: "half",
+  }), env, job, a);
+  assert.equal(tooLarge.status, 413);
+  const longQuery = "سياسة استرجاع الملابس ".repeat(10);
+  assert.deepEqual(await knowledge.searchKnowledge({}, a, "sa", longQuery), []);
   await registry.prepare("UPDATE sessions SET revoked=1 WHERE token_hash=?").bind(hash(tokenA)).run();
   assert.equal((await get(tokenA)).status, 401);
   console.log("D1 Worker integration: authentication, tenant isolation, quotes and revocation passed");

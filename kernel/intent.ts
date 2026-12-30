@@ -29,11 +29,11 @@ function cityFor(token: string): string | null {
   if (token.startsWith("لل")) candidates.push("ال" + token.slice(2));
   if (token.startsWith("ل")) candidates.push(token.slice(1), "ال" + token.slice(1));
   if (token.startsWith("ال")) candidates.push(token.slice(2));
-  return candidates.map((candidate) => CITIES[candidate]).find(Boolean) ?? null;
+  return candidates.map((candidate) => Object.hasOwn(CITIES, candidate) ? CITIES[candidate] : null).find(Boolean) ?? null;
 }
 
 export function extractIntent(text: unknown): IntentDto {
-  const tokens = typeof text === "string" ? normalize(text).match(/[\p{L}\p{N}_]+/gu) ?? [] : [];
+  const tokens: string[] = typeof text === "string" ? normalize(text).match(/[\p{L}\p{N}_]+/gu) ?? [] : [];
   const intent = INTENTS.find(([, cues]) => tokens.some((token) => cues.has(token)))?.[0] ?? "unknown";
   const included: string[] = [];
   const excluded: string[] = [];
@@ -45,7 +45,7 @@ export function extractIntent(text: unknown): IntentDto {
       negation = 3;
       continue;
     }
-    const color = COLORS[token];
+    const color = Object.hasOwn(COLORS, token) ? COLORS[token] : undefined;
     if (color) {
       (negation > 0 ? excluded : included).push(color);
       negation = 0;
@@ -60,8 +60,8 @@ export function extractIntent(text: unknown): IntentDto {
     }
   }
   if (budgets.length > 1) flags.push("MULTIPLE_BUDGETS");
-  const itemTypes = unique(tokens.flatMap((token) => ITEMS[token] ? [ITEMS[token]] : []));
-  const sizes = tokens.includes("مقاس") ? unique(tokens.flatMap((token) => SIZES[token] ? [SIZES[token]] : [])) : [];
+  const itemTypes = unique(tokens.flatMap((token) => Object.hasOwn(ITEMS, token) ? [ITEMS[token]] : []));
+  const sizes = tokens.includes("مقاس") ? unique(tokens.flatMap((token) => Object.hasOwn(SIZES, token) ? [SIZES[token]] : [])) : [];
   const budget = budgets[0] ?? null;
   const missing: string[] = [];
   if (["search", "buy", "compare", "price_question", "unknown"].includes(intent)) {

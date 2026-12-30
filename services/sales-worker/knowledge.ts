@@ -1,3 +1,4 @@
+import { readBody } from "./body.ts";
 export interface Statement {
   bind(...values: (string | number)[]): Statement;
   first<T>(): Promise<T | null>;
@@ -20,6 +21,7 @@ interface AI {
   run(model: string, input: { text: string[] }): Promise<{ data: number[][] }>;
 }
 interface Vectors {
+  deleteByIds(ids: string[]): Promise<unknown>;
   upsert(vectors: { id: string; values: number[]; namespace: string }[]): Promise<unknown>;
   query(values: number[], options: { namespace: string; topK: number }): Promise<{ matches: { id: string }[] }>;
 }
@@ -54,8 +56,9 @@ export async function uploadKnowledge(request: Request, env: KnowledgeEnv, conte
   if (!request.headers.get("Content-Type")?.startsWith("text/plain")) {
     return Response.json({ code: "TEXT_REQUIRED" }, { status: 415 });
   }
-  const text = await request.text();
-  if (!text.trim() || new TextEncoder().encode(text).length > 32768) {
+  const text = await readBody(request, 32768);
+  if (text === null) return Response.json({ code: "PAYLOAD_TOO_LARGE_OR_INVALID" }, { status: 413 });
+  if (!text.trim()) {
     return Response.json({ code: "INVALID_DOCUMENT" }, { status: 400 });
   }
   const id = crypto.randomUUID();
@@ -82,7 +85,10 @@ export async function indexKnowledge(env: KnowledgeEnv, job: KnowledgeJob) {
   const doc = await db.prepare("SELECT id,object_key,status FROM knowledge_documents WHERE id=? AND store_id=?")
     .bind(job.document_id, job.store_id).first<Document>();
   if (!doc) throw new Error("Document not found");
-  if (doc.status !== "pending") return;
+  if (doc.status !== "pending") {
+    if (doc.status === "deleted") await removeVectors(env, doc.id);
+    return;
+  }
   const object = await env.KNOWLEDGE_BUCKET.get(doc.object_key);
   if (!object) throw new Error("Source object missing");
   const text = await object.text();
@@ -98,13 +104,26 @@ export async function indexKnowledge(env: KnowledgeEnv, job: KnowledgeJob) {
     })));
   }
   await db.batch([
-    db.prepare("DELETE FROM knowledge_chunks WHERE document_id=? AND store_id=?").bind(doc.id, job.store_id),
+    db.prepare("DELETE FROM knowledge_chunks WHERE document_id=? AND store_id=? " +
+      "AND EXISTS (SELECT 1 FROM knowledge_documents WHERE id=? AND store_id=? AND status='pending')")
+      .bind(doc.id, job.store_id, doc.id, job.store_id),
     ...rows.map((row) => db.prepare(
-      "INSERT INTO knowledge_chunks (id,document_id,store_id,content) VALUES (?,?,?,?)",
-    ).bind(row.id, doc.id, job.store_id, row.content)),
+      "INSERT INTO knowledge_chunks (id,document_id,store_id,content) " +
+      "SELECT ?,?,?,? WHERE EXISTS (SELECT 1 FROM knowledge_documents WHERE id=? AND store_id=? AND status='pending')",
+    ).bind(row.id, doc.id, job.store_id, row.content, doc.id, job.store_id)),
     db.prepare("UPDATE knowledge_documents SET status='indexed' WHERE id=? AND store_id=? AND status='pending'")
       .bind(doc.id, job.store_id),
   ]);
+  const current = await db.prepare("SELECT status FROM knowledge_documents WHERE id=? AND store_id=?")
+    .bind(doc.id, job.store_id).first<{ status: string }>();
+  if (current?.status === "deleted") await removeVectors(env, doc.id);
+}
+
+// A source is capped at 32768 bytes and each chunk contains up to 800
+// Unicode code points, so at most 41 deterministic IDs can exist.
+async function removeVectors(env: KnowledgeEnv, documentId: string) {
+  if (!env.VECTORS) return;
+  await env.VECTORS.deleteByIds(Array.from({ length: 41 }, (_, index) => documentId + ":" + index));
 }
 
 export async function searchKnowledge(env: KnowledgeEnv, db: Database, storeId: string, query: string) {
@@ -122,18 +141,17 @@ export async function searchKnowledge(env: KnowledgeEnv, db: Database, storeId: 
     }
     return rows;
   }
-  const escaped = query.replace(/[\\%_]/g, "\\$&");
   const { results } = await db.prepare("SELECT c.id,c.document_id,c.content FROM knowledge_chunks c " +
     "JOIN knowledge_documents d ON d.id=c.document_id AND d.store_id=c.store_id " +
-    "WHERE c.store_id=? AND d.status='indexed' AND c.content LIKE ? ESCAPE '\\' LIMIT 5")
-    .bind(storeId, "%" + escaped + "%").all<{ id: string; document_id: string; content: string }>();
+    "WHERE c.store_id=? AND d.status='indexed' AND instr(c.content, ?) > 0 LIMIT 5")
+    .bind(storeId, query).all<{ id: string; document_id: string; content: string }>();
   return results;
 }
 
 export async function manageKnowledge(
   request: Request, env: KnowledgeEnv, db: Database, context: Context, action: "retry" | "delete",
 ) {
-  const id = (await request.text()).trim();
+  const id = (await readBody(request, 64))?.trim() ?? "";
   if (!/^[0-9a-f-]{36}$/.test(id)) return Response.json({ code: "INVALID_ID" }, { status: 400 });
   const doc = await db.prepare("SELECT id,object_key,status FROM knowledge_documents WHERE id=? AND store_id=?")
     .bind(id, context.store_id).first<Document>();
@@ -150,6 +168,7 @@ export async function manageKnowledge(
     db.prepare("UPDATE knowledge_documents SET status='deleted' WHERE id=? AND store_id=?").bind(id, context.store_id),
     db.prepare("DELETE FROM knowledge_chunks WHERE document_id=? AND store_id=?").bind(id, context.store_id),
   ]);
+  await removeVectors(env, doc.id);
   await env.KNOWLEDGE_BUCKET.delete(doc.object_key);
   return Response.json({ status: "deleted" });
 }

@@ -1,3 +1,4 @@
+import { readBody } from "./body.ts";
 import { indexKnowledge, manageKnowledge, searchKnowledge, tenantDatabase, uploadKnowledge } from "./knowledge.ts";
 import type { KnowledgeEnv, KnowledgeJob } from "./knowledge.ts";
 import { quoteBasket } from "../../kernel/basket.ts";
@@ -57,7 +58,7 @@ export default {
     }
     if (path === "/v1/knowledge") return uploadKnowledge(request, env, session, db);
     if (path === "/v1/knowledge/search") {
-      const query = (await request.text()).trim();
+      const query = (await readBody(request, 2000))?.trim();
       if (!query || query.length > 500) return reply("INVALID_INPUT", 400);
       return Response.json({ status: "success", results: await searchKnowledge(env, db, session.store_id, query) });
     }
@@ -68,8 +69,8 @@ export default {
     if (path === "/v1/catalog") return Response.json({ status: "success", catalog });
     let body: unknown;
     try {
-      const text = await request.text();
-      if (text.length > 16384) return reply("PAYLOAD_TOO_LARGE", 413);
+      const text = await readBody(request, 16384);
+      if (text === null) return reply("PAYLOAD_TOO_LARGE", 413);
       body = JSON.parse(text);
     } catch {
       return reply("INVALID_INPUT", 400);
