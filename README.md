@@ -8,6 +8,9 @@
 
 A full-stack React template for multi-tenant SaaS with sign-in, team workspaces, and Stripe subscriptions. It is built with TypeScript, tRPC, Drizzle ORM, PostgreSQL, and shadcn/ui, and runs on Cloudflare Workers. Each Git worktree gets [its own database and ports](https://reactstarter.com/getting-started/worktrees), so you can run AI coding agents in parallel. See the [live demo](https://demo.reactstarter.com).
 
+> **AI Sales fork** — This is a fork of [kriasoft/react-starter-kit](https://github.com/kriasoft/react-starter-kit) (MIT License, see `LICENSE`).
+> Adaptation plan: replace Neon PostgreSQL/Hyperdrive with Cloudflare D1 (central registry + one database per company); billing and demo surfaces are being replaced per the parent project's migration plan. Upstream `main` is kept clean; AI Sales work lands on `ai-sales/*` branches.
+
 ## Highlights
 
 - **Sign-in** – Email codes, passkeys, and Google OAuth through Better Auth
