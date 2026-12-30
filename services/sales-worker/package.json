@@ -1,0 +1,7 @@
+{
+  "name": "ai-sales-worker-local",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node test.mjs" },
+  "devDependencies": { "esbuild": "^0.25.0", "miniflare": "^3.20250101.0" }
+}

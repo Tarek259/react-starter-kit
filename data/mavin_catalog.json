@@ -1,0 +1,3498 @@
+{
+  "metadata": {
+    "name": "MavinWear mock catalog",
+    "currency": "EGP",
+    "scraped_at_utc": "2026-12-28T17:36:13.647541+00:00",
+    "source": "https://www.mavin-wear.com/products.json",
+    "pages_fetched": 1,
+    "complete": false,
+    "page_size": 50,
+    "next_page": 2,
+    "product_count": 50,
+    "variant_count": 200,
+    "notice": "Titles, prices, options and image URLs are source snapshots. Stock quantities, shipping and installments are synthetic. Checkout discounts are not included."
+  },
+  "mock_shipping_egp": {
+    "Cairo": 65,
+    "Giza": 75,
+    "Alexandria": 95,
+    "Other": 120
+  },
+  "mock_installment_plans": [
+    {
+      "months": 3,
+      "fee_percent": 0
+    },
+    {
+      "months": 6,
+      "fee_percent": 6
+    }
+  ],
+  "products": [
+    {
+      "id": "mavin-p-11022661845304",
+      "source_product_id": 11022661845304,
+      "title": "Varsity Stripe Sweatpants",
+      "category": "pants",
+      "category_ar": "بنطلون",
+      "source_product_type": "Pants",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/varsity-stripe-sweatpants-charcoal-01.jpg?v=1796331514",
+      "source_url": "https://www.mavin-wear.com/products/varsity-stripe-sweatpants",
+      "variants": [
+        {
+          "id": "mavin-v-53811109200184",
+          "source_variant_id": 53811109200184,
+          "options": {
+            "Color": "Charcoal",
+            "Size": "S"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 4,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/varsity-stripe-sweatpants-charcoal-01.jpg?v=1796331514"
+        },
+        {
+          "id": "mavin-v-53811109232952",
+          "source_variant_id": 53811109232952,
+          "options": {
+            "Color": "Charcoal",
+            "Size": "M"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 8,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/varsity-stripe-sweatpants-charcoal-01.jpg?v=1796331514"
+        },
+        {
+          "id": "mavin-v-53811109265720",
+          "source_variant_id": 53811109265720,
+          "options": {
+            "Color": "Charcoal",
+            "Size": "L"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 1,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/varsity-stripe-sweatpants-charcoal-01.jpg?v=1796331514"
+        },
+        {
+          "id": "mavin-v-53811109298488",
+          "source_variant_id": 53811109298488,
+          "options": {
+            "Color": "Charcoal",
+            "Size": "XL"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 6,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/varsity-stripe-sweatpants-charcoal-01.jpg?v=1796331514"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11022661681464",
+      "source_product_id": 11022661681464,
+      "title": "Varsity Stripe Zip-Up",
+      "category": "zipup",
+      "category_ar": "زيب أب",
+      "source_product_type": "Zip-Up",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/varsity-stripe-zip-up-charcoal-01.jpg?v=1796331513",
+      "source_url": "https://www.mavin-wear.com/products/varsity-stripe-zip-up",
+      "variants": [
+        {
+          "id": "mavin-v-53811108708664",
+          "source_variant_id": 53811108708664,
+          "options": {
+            "Color": "Charcoal",
+            "Size": "S"
+          },
+          "price_egp": 1140.0,
+          "compare_at_price_egp": 1140.0,
+          "source_available": true,
+          "mock_stock": 4,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/varsity-stripe-zip-up-charcoal-01.jpg?v=1796331513"
+        },
+        {
+          "id": "mavin-v-53811108741432",
+          "source_variant_id": 53811108741432,
+          "options": {
+            "Color": "Charcoal",
+            "Size": "M"
+          },
+          "price_egp": 1140.0,
+          "compare_at_price_egp": 1140.0,
+          "source_available": true,
+          "mock_stock": 8,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/varsity-stripe-zip-up-charcoal-01.jpg?v=1796331513"
+        },
+        {
+          "id": "mavin-v-53811108774200",
+          "source_variant_id": 53811108774200,
+          "options": {
+            "Color": "Charcoal",
+            "Size": "L"
+          },
+          "price_egp": 1140.0,
+          "compare_at_price_egp": 1140.0,
+          "source_available": true,
+          "mock_stock": 1,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/varsity-stripe-zip-up-charcoal-01.jpg?v=1796331513"
+        },
+        {
+          "id": "mavin-v-53811108806968",
+          "source_variant_id": 53811108806968,
+          "options": {
+            "Color": "Charcoal",
+            "Size": "XL"
+          },
+          "price_egp": 1140.0,
+          "compare_at_price_egp": 1140.0,
+          "source_available": true,
+          "mock_stock": 9,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/varsity-stripe-zip-up-charcoal-01.jpg?v=1796331513"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11022667678008",
+      "source_product_id": 11022667678008,
+      "title": "Thunder Washed Sweatpants",
+      "category": "pants",
+      "category_ar": "بنطلون",
+      "source_product_type": "Pants",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/thunder-washed-sweatpants-black-01.jpg?v=1797974397",
+      "source_url": "https://www.mavin-wear.com/products/thunder-washed-sweatpants",
+      "variants": [
+        {
+          "id": "mavin-v-53811116212536",
+          "source_variant_id": 53811116212536,
+          "options": {
+            "Color": "Black",
+            "Size": "S"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 2,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/thunder-washed-sweatpants-black-01.jpg?v=1797974397"
+        },
+        {
+          "id": "mavin-v-53811116245304",
+          "source_variant_id": 53811116245304,
+          "options": {
+            "Color": "Black",
+            "Size": "M"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 12,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/thunder-washed-sweatpants-black-01.jpg?v=1797974397"
+        },
+        {
+          "id": "mavin-v-53811116278072",
+          "source_variant_id": 53811116278072,
+          "options": {
+            "Color": "Black",
+            "Size": "L"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 9,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/thunder-washed-sweatpants-black-01.jpg?v=1797974397"
+        },
+        {
+          "id": "mavin-v-53811116310840",
+          "source_variant_id": 53811116310840,
+          "options": {
+            "Color": "Black",
+            "Size": "XL"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 11,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/thunder-washed-sweatpants-black-01.jpg?v=1797974397"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11022667776312",
+      "source_product_id": 11022667776312,
+      "title": "Samurai Graphic Sweatpants",
+      "category": "pants",
+      "category_ar": "بنطلون",
+      "source_product_type": "Pants",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/samurai-graphic-sweatpants-black-01.jpg?v=1797974397",
+      "source_url": "https://www.mavin-wear.com/products/samurai-graphic-sweatpants",
+      "variants": [
+        {
+          "id": "mavin-v-53811116376376",
+          "source_variant_id": 53811116376376,
+          "options": {
+            "Color": "Black",
+            "Size": "S"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 12,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/samurai-graphic-sweatpants-black-01.jpg?v=1797974397"
+        },
+        {
+          "id": "mavin-v-53811116409144",
+          "source_variant_id": 53811116409144,
+          "options": {
+            "Color": "Black",
+            "Size": "M"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 9,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/samurai-graphic-sweatpants-black-01.jpg?v=1797974397"
+        },
+        {
+          "id": "mavin-v-53811116441912",
+          "source_variant_id": 53811116441912,
+          "options": {
+            "Color": "Black",
+            "Size": "L"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 8,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/samurai-graphic-sweatpants-black-01.jpg?v=1797974397"
+        },
+        {
+          "id": "mavin-v-53811116474680",
+          "source_variant_id": 53811116474680,
+          "options": {
+            "Color": "Black",
+            "Size": "XL"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 11,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/samurai-graphic-sweatpants-black-01.jpg?v=1797974397"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11170502312248",
+      "source_product_id": 11170502312248,
+      "title": "Essential Hoodie",
+      "category": "hoodie",
+      "category_ar": "هودي",
+      "source_product_type": "Hoodie",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/rogue-washed-hoodie-light-grey-02.jpg?v=1797974398",
+      "source_url": "https://www.mavin-wear.com/products/rogue-washed-hoodie-copy",
+      "variants": [
+        {
+          "id": "mavin-v-54396266709304",
+          "source_variant_id": 54396266709304,
+          "options": {
+            "Color": "Light Grey",
+            "Size": "S"
+          },
+          "price_egp": 1020.0,
+          "compare_at_price_egp": 1020.0,
+          "source_available": true,
+          "mock_stock": 7,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/rogue-washed-hoodie-light-grey-01.jpg?v=1797974398"
+        },
+        {
+          "id": "mavin-v-54396266742072",
+          "source_variant_id": 54396266742072,
+          "options": {
+            "Color": "Light Grey",
+            "Size": "M"
+          },
+          "price_egp": 1020.0,
+          "compare_at_price_egp": 1020.0,
+          "source_available": true,
+          "mock_stock": 1,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/rogue-washed-hoodie-light-grey-01.jpg?v=1797974398"
+        },
+        {
+          "id": "mavin-v-54396266774840",
+          "source_variant_id": 54396266774840,
+          "options": {
+            "Color": "Light Grey",
+            "Size": "L"
+          },
+          "price_egp": 1020.0,
+          "compare_at_price_egp": 1020.0,
+          "source_available": true,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/rogue-washed-hoodie-light-grey-01.jpg?v=1797974398"
+        },
+        {
+          "id": "mavin-v-54396266807608",
+          "source_variant_id": 54396266807608,
+          "options": {
+            "Color": "Light Grey",
+            "Size": "XL"
+          },
+          "price_egp": 1020.0,
+          "compare_at_price_egp": 1020.0,
+          "source_available": true,
+          "mock_stock": 1,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/rogue-washed-hoodie-light-grey-01.jpg?v=1797974398"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11022683701560",
+      "source_product_id": 11022683701560,
+      "title": "Storm Shell Jacket",
+      "category": "jacket",
+      "category_ar": "جاكيت",
+      "source_product_type": "Jacket",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/storm-shell-jacket-black-01.jpg?v=1797943464",
+      "source_url": "https://www.mavin-wear.com/products/storm-shell-jacket",
+      "variants": [
+        {
+          "id": "mavin-v-53811138363704",
+          "source_variant_id": 53811138363704,
+          "options": {
+            "Color": "Black",
+            "Size": "S"
+          },
+          "price_egp": 1290.0,
+          "compare_at_price_egp": 1290.0,
+          "source_available": true,
+          "mock_stock": 9,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/storm-shell-jacket-black-01.jpg?v=1797943464"
+        },
+        {
+          "id": "mavin-v-53811138396472",
+          "source_variant_id": 53811138396472,
+          "options": {
+            "Color": "Black",
+            "Size": "M"
+          },
+          "price_egp": 1290.0,
+          "compare_at_price_egp": 1290.0,
+          "source_available": true,
+          "mock_stock": 8,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/storm-shell-jacket-black-01.jpg?v=1797943464"
+        },
+        {
+          "id": "mavin-v-53811138429240",
+          "source_variant_id": 53811138429240,
+          "options": {
+            "Color": "Black",
+            "Size": "L"
+          },
+          "price_egp": 1290.0,
+          "compare_at_price_egp": 1290.0,
+          "source_available": true,
+          "mock_stock": 9,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/storm-shell-jacket-black-01.jpg?v=1797943464"
+        },
+        {
+          "id": "mavin-v-53811138462008",
+          "source_variant_id": 53811138462008,
+          "options": {
+            "Color": "Black",
+            "Size": "XL"
+          },
+          "price_egp": 1290.0,
+          "compare_at_price_egp": 1290.0,
+          "source_available": false,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/storm-shell-jacket-black-01.jpg?v=1797943464"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11022657061176",
+      "source_product_id": 11022657061176,
+      "title": "Legacy Striped Zip-Up",
+      "category": "zipup",
+      "category_ar": "زيب أب",
+      "source_product_type": "Zip-Up",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/legacy-striped-zip-up-burgundy-01.jpg?v=1797359225",
+      "source_url": "https://www.mavin-wear.com/products/legacy-striped-zip-up-burgundy",
+      "variants": [
+        {
+          "id": "mavin-v-53811099009336",
+          "source_variant_id": 53811099009336,
+          "options": {
+            "Color": "Burgundy",
+            "Size": "S"
+          },
+          "price_egp": 1140.0,
+          "compare_at_price_egp": 1140.0,
+          "source_available": true,
+          "mock_stock": 5,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/legacy-striped-zip-up-burgundy-01.jpg?v=1797359225"
+        },
+        {
+          "id": "mavin-v-53811099042104",
+          "source_variant_id": 53811099042104,
+          "options": {
+            "Color": "Burgundy",
+            "Size": "M"
+          },
+          "price_egp": 1140.0,
+          "compare_at_price_egp": 1140.0,
+          "source_available": true,
+          "mock_stock": 8,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/legacy-striped-zip-up-burgundy-01.jpg?v=1797359225"
+        },
+        {
+          "id": "mavin-v-53811099074872",
+          "source_variant_id": 53811099074872,
+          "options": {
+            "Color": "Burgundy",
+            "Size": "L"
+          },
+          "price_egp": 1140.0,
+          "compare_at_price_egp": 1140.0,
+          "source_available": false,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/legacy-striped-zip-up-burgundy-01.jpg?v=1797359225"
+        },
+        {
+          "id": "mavin-v-53811099107640",
+          "source_variant_id": 53811099107640,
+          "options": {
+            "Color": "Burgundy",
+            "Size": "XL"
+          },
+          "price_egp": 1140.0,
+          "compare_at_price_egp": 1140.0,
+          "source_available": false,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/legacy-striped-zip-up-burgundy-01.jpg?v=1797359225"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11022655095096",
+      "source_product_id": 11022655095096,
+      "title": "Emblem Oversized Zip-Up",
+      "category": "zipup",
+      "category_ar": "زيب أب",
+      "source_product_type": "Zip-Up",
+      "fit_inferred": "oversized",
+      "season_inferred": "winter",
+      "tags": [
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/emblem-oversized-zip-up-grey-01.jpg?v=1797359225",
+      "source_url": "https://www.mavin-wear.com/products/emblem-oversized-zip-up-grey",
+      "variants": [
+        {
+          "id": "mavin-v-53811096256824",
+          "source_variant_id": 53811096256824,
+          "options": {
+            "Color": "Grey",
+            "Size": "S"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 8,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/emblem-oversized-zip-up-grey-01.jpg?v=1797359225"
+        },
+        {
+          "id": "mavin-v-53811096289592",
+          "source_variant_id": 53811096289592,
+          "options": {
+            "Color": "Grey",
+            "Size": "M"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/emblem-oversized-zip-up-grey-01.jpg?v=1797359225"
+        },
+        {
+          "id": "mavin-v-53811096322360",
+          "source_variant_id": 53811096322360,
+          "options": {
+            "Color": "Grey",
+            "Size": "L"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 12,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/emblem-oversized-zip-up-grey-01.jpg?v=1797359225"
+        },
+        {
+          "id": "mavin-v-53811096355128",
+          "source_variant_id": 53811096355128,
+          "options": {
+            "Color": "Grey",
+            "Size": "XL"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 9,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/emblem-oversized-zip-up-grey-01.jpg?v=1797359225"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11022657192248",
+      "source_product_id": 11022657192248,
+      "title": "Legacy Striped Zip-Up",
+      "category": "zipup",
+      "category_ar": "زيب أب",
+      "source_product_type": "Zip-Up",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/legacy-striped-zip-up-charcoal-02.jpg?v=1797359225",
+      "source_url": "https://www.mavin-wear.com/products/legacy-striped-zip-up-charcoal",
+      "variants": [
+        {
+          "id": "mavin-v-53811099337016",
+          "source_variant_id": 53811099337016,
+          "options": {
+            "Color": "Charcoal",
+            "Size": "S"
+          },
+          "price_egp": 1140.0,
+          "compare_at_price_egp": 1140.0,
+          "source_available": true,
+          "mock_stock": 5,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/legacy-striped-zip-up-charcoal-01.jpg?v=1797359225"
+        },
+        {
+          "id": "mavin-v-53811099369784",
+          "source_variant_id": 53811099369784,
+          "options": {
+            "Color": "Charcoal",
+            "Size": "M"
+          },
+          "price_egp": 1140.0,
+          "compare_at_price_egp": 1140.0,
+          "source_available": true,
+          "mock_stock": 5,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/legacy-striped-zip-up-charcoal-01.jpg?v=1797359225"
+        },
+        {
+          "id": "mavin-v-53811099402552",
+          "source_variant_id": 53811099402552,
+          "options": {
+            "Color": "Charcoal",
+            "Size": "L"
+          },
+          "price_egp": 1140.0,
+          "compare_at_price_egp": 1140.0,
+          "source_available": true,
+          "mock_stock": 3,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/legacy-striped-zip-up-charcoal-01.jpg?v=1797359225"
+        },
+        {
+          "id": "mavin-v-53811099435320",
+          "source_variant_id": 53811099435320,
+          "options": {
+            "Color": "Charcoal",
+            "Size": "XL"
+          },
+          "price_egp": 1140.0,
+          "compare_at_price_egp": 1140.0,
+          "source_available": false,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/legacy-striped-zip-up-charcoal-01.jpg?v=1797359225"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11022687437112",
+      "source_product_id": 11022687437112,
+      "title": "Rival Crewneck",
+      "category": "sweatshirt",
+      "category_ar": "سويت شيرت",
+      "source_product_type": "Crewneck",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/rival-crewneck-light-grey-01.jpg?v=1797359224",
+      "source_url": "https://www.mavin-wear.com/products/rival-crewneck-light-grey",
+      "variants": [
+        {
+          "id": "mavin-v-53811144294712",
+          "source_variant_id": 53811144294712,
+          "options": {
+            "Color": "Light Grey",
+            "Size": "S"
+          },
+          "price_egp": 990.0,
+          "compare_at_price_egp": 990.0,
+          "source_available": true,
+          "mock_stock": 11,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/rival-crewneck-light-grey-01.jpg?v=1797359224"
+        },
+        {
+          "id": "mavin-v-53811144327480",
+          "source_variant_id": 53811144327480,
+          "options": {
+            "Color": "Light Grey",
+            "Size": "M"
+          },
+          "price_egp": 990.0,
+          "compare_at_price_egp": 990.0,
+          "source_available": true,
+          "mock_stock": 1,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/rival-crewneck-light-grey-01.jpg?v=1797359224"
+        },
+        {
+          "id": "mavin-v-53811144360248",
+          "source_variant_id": 53811144360248,
+          "options": {
+            "Color": "Light Grey",
+            "Size": "L"
+          },
+          "price_egp": 990.0,
+          "compare_at_price_egp": 990.0,
+          "source_available": true,
+          "mock_stock": 11,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/rival-crewneck-light-grey-01.jpg?v=1797359224"
+        },
+        {
+          "id": "mavin-v-53811144393016",
+          "source_variant_id": 53811144393016,
+          "options": {
+            "Color": "Light Grey",
+            "Size": "XL"
+          },
+          "price_egp": 990.0,
+          "compare_at_price_egp": 990.0,
+          "source_available": true,
+          "mock_stock": 4,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/rival-crewneck-light-grey-01.jpg?v=1797359224"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11022687371576",
+      "source_product_id": 11022687371576,
+      "title": "Rival Crewneck",
+      "category": "sweatshirt",
+      "category_ar": "سويت شيرت",
+      "source_product_type": "Crewneck",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/rival-crewneck-navy-x-light-grey-01.jpg?v=1797359224",
+      "source_url": "https://www.mavin-wear.com/products/rival-crewneck-navy-x-light-grey",
+      "variants": [
+        {
+          "id": "mavin-v-53811144130872",
+          "source_variant_id": 53811144130872,
+          "options": {
+            "Color": "Navy x Light Grey",
+            "Size": "S"
+          },
+          "price_egp": 920.0,
+          "compare_at_price_egp": 920.0,
+          "source_available": true,
+          "mock_stock": 10,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/rival-crewneck-navy-x-light-grey-01.jpg?v=1797359224"
+        },
+        {
+          "id": "mavin-v-53811144163640",
+          "source_variant_id": 53811144163640,
+          "options": {
+            "Color": "Navy x Light Grey",
+            "Size": "M"
+          },
+          "price_egp": 920.0,
+          "compare_at_price_egp": 920.0,
+          "source_available": true,
+          "mock_stock": 11,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/rival-crewneck-navy-x-light-grey-01.jpg?v=1797359224"
+        },
+        {
+          "id": "mavin-v-53811144196408",
+          "source_variant_id": 53811144196408,
+          "options": {
+            "Color": "Navy x Light Grey",
+            "Size": "L"
+          },
+          "price_egp": 920.0,
+          "compare_at_price_egp": 920.0,
+          "source_available": true,
+          "mock_stock": 4,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/rival-crewneck-navy-x-light-grey-01.jpg?v=1797359224"
+        },
+        {
+          "id": "mavin-v-53811144229176",
+          "source_variant_id": 53811144229176,
+          "options": {
+            "Color": "Navy x Light Grey",
+            "Size": "XL"
+          },
+          "price_egp": 920.0,
+          "compare_at_price_egp": 920.0,
+          "source_available": false,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/rival-crewneck-navy-x-light-grey-01.jpg?v=1797359224"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11022661779768",
+      "source_product_id": 11022661779768,
+      "title": "Varsity Stripe Zip-Up",
+      "category": "zipup",
+      "category_ar": "زيب أب",
+      "source_product_type": "Zip-Up",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/varsity-stripe-zip-up-green-01.jpg?v=1796331513",
+      "source_url": "https://www.mavin-wear.com/products/varsity-stripe-zip-up-2",
+      "variants": [
+        {
+          "id": "mavin-v-53811109036344",
+          "source_variant_id": 53811109036344,
+          "options": {
+            "Color": "Green",
+            "Size": "S"
+          },
+          "price_egp": 1140.0,
+          "compare_at_price_egp": 1140.0,
+          "source_available": true,
+          "mock_stock": 11,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/varsity-stripe-zip-up-green-01.jpg?v=1796331513"
+        },
+        {
+          "id": "mavin-v-53811109069112",
+          "source_variant_id": 53811109069112,
+          "options": {
+            "Color": "Green",
+            "Size": "M"
+          },
+          "price_egp": 1140.0,
+          "compare_at_price_egp": 1140.0,
+          "source_available": true,
+          "mock_stock": 3,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/varsity-stripe-zip-up-green-01.jpg?v=1796331513"
+        },
+        {
+          "id": "mavin-v-53811109101880",
+          "source_variant_id": 53811109101880,
+          "options": {
+            "Color": "Green",
+            "Size": "L"
+          },
+          "price_egp": 1140.0,
+          "compare_at_price_egp": 1140.0,
+          "source_available": true,
+          "mock_stock": 12,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/varsity-stripe-zip-up-green-01.jpg?v=1796331513"
+        },
+        {
+          "id": "mavin-v-53811109134648",
+          "source_variant_id": 53811109134648,
+          "options": {
+            "Color": "Green",
+            "Size": "XL"
+          },
+          "price_egp": 1140.0,
+          "compare_at_price_egp": 1140.0,
+          "source_available": true,
+          "mock_stock": 4,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/varsity-stripe-zip-up-green-01.jpg?v=1796331513"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11022665220408",
+      "source_product_id": 11022665220408,
+      "title": "Varsity Stripe Sweatpants",
+      "category": "pants",
+      "category_ar": "بنطلون",
+      "source_product_type": "Pants",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/varsity-stripe-sweatpants-green-v2-02.jpg?v=1796050281",
+      "source_url": "https://www.mavin-wear.com/products/varsity-stripe-sweatpants-2",
+      "variants": [
+        {
+          "id": "mavin-v-53811113099576",
+          "source_variant_id": 53811113099576,
+          "options": {
+            "Color": "Green",
+            "Size": "S"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 7,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/varsity-stripe-sweatpants-green-v2-01.jpg?v=1796050289"
+        },
+        {
+          "id": "mavin-v-53811113132344",
+          "source_variant_id": 53811113132344,
+          "options": {
+            "Color": "Green",
+            "Size": "M"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/varsity-stripe-sweatpants-green-v2-01.jpg?v=1796050289"
+        },
+        {
+          "id": "mavin-v-53811113165112",
+          "source_variant_id": 53811113165112,
+          "options": {
+            "Color": "Green",
+            "Size": "L"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 3,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/varsity-stripe-sweatpants-green-v2-01.jpg?v=1796050289"
+        },
+        {
+          "id": "mavin-v-53811113197880",
+          "source_variant_id": 53811113197880,
+          "options": {
+            "Color": "Green",
+            "Size": "XL"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 11,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/varsity-stripe-sweatpants-green-v2-01.jpg?v=1796050289"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11022657126712",
+      "source_product_id": 11022657126712,
+      "title": "Legacy Striped Zip-Up",
+      "category": "zipup",
+      "category_ar": "زيب أب",
+      "source_product_type": "Zip-Up",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/legacy-striped-zip-up-black-02.jpg?v=1796823427",
+      "source_url": "https://www.mavin-wear.com/products/legacy-striped-zip-up-2",
+      "variants": [
+        {
+          "id": "mavin-v-53811099173176",
+          "source_variant_id": 53811099173176,
+          "options": {
+            "Color": "Black",
+            "Size": "S"
+          },
+          "price_egp": 1140.0,
+          "compare_at_price_egp": 1140.0,
+          "source_available": true,
+          "mock_stock": 11,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/legacy-striped-zip-up-black-01.jpg?v=1796823427"
+        },
+        {
+          "id": "mavin-v-53811099205944",
+          "source_variant_id": 53811099205944,
+          "options": {
+            "Color": "Black",
+            "Size": "M"
+          },
+          "price_egp": 1140.0,
+          "compare_at_price_egp": 1140.0,
+          "source_available": true,
+          "mock_stock": 5,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/legacy-striped-zip-up-black-01.jpg?v=1796823427"
+        },
+        {
+          "id": "mavin-v-53811099238712",
+          "source_variant_id": 53811099238712,
+          "options": {
+            "Color": "Black",
+            "Size": "L"
+          },
+          "price_egp": 1140.0,
+          "compare_at_price_egp": 1140.0,
+          "source_available": true,
+          "mock_stock": 2,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/legacy-striped-zip-up-black-01.jpg?v=1796823427"
+        },
+        {
+          "id": "mavin-v-53811099271480",
+          "source_variant_id": 53811099271480,
+          "options": {
+            "Color": "Black",
+            "Size": "XL"
+          },
+          "price_egp": 1140.0,
+          "compare_at_price_egp": 1140.0,
+          "source_available": true,
+          "mock_stock": 9,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/legacy-striped-zip-up-black-01.jpg?v=1796823427"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11100470280504",
+      "source_product_id": 11100470280504,
+      "title": "Essential Stripe Sweatpants",
+      "category": "pants",
+      "category_ar": "بنطلون",
+      "source_product_type": "Sweatpants",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "Dark Grey",
+        "NEW",
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/essential-wide-leg-sweatpants-dark-grey-02.jpg?v=1796823428",
+      "source_url": "https://www.mavin-wear.com/products/essential-wide-leg-sweatpants-dark-grey",
+      "variants": [
+        {
+          "id": "mavin-v-54094772142392",
+          "source_variant_id": 54094772142392,
+          "options": {
+            "Color": "Dark Grey",
+            "Size": "S"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 3,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/essential-wide-leg-sweatpants-dark-grey-01.jpg?v=1796823428"
+        },
+        {
+          "id": "mavin-v-54094772175160",
+          "source_variant_id": 54094772175160,
+          "options": {
+            "Color": "Dark Grey",
+            "Size": "M"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 6,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/essential-wide-leg-sweatpants-dark-grey-01.jpg?v=1796823428"
+        },
+        {
+          "id": "mavin-v-54094772207928",
+          "source_variant_id": 54094772207928,
+          "options": {
+            "Color": "Dark Grey",
+            "Size": "L"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 5,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/essential-wide-leg-sweatpants-dark-grey-01.jpg?v=1796823428"
+        },
+        {
+          "id": "mavin-v-54094772240696",
+          "source_variant_id": 54094772240696,
+          "options": {
+            "Color": "Dark Grey",
+            "Size": "XL"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 5,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/essential-wide-leg-sweatpants-dark-grey-01.jpg?v=1796823428"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11100470214968",
+      "source_product_id": 11100470214968,
+      "title": "Essential Stripe Sweatpants",
+      "category": "pants",
+      "category_ar": "بنطلون",
+      "source_product_type": "Sweatpants",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "Burgundy",
+        "NEW",
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/essential-wide-leg-sweatpants-burgundy-02.jpg?v=1796823427",
+      "source_url": "https://www.mavin-wear.com/products/essential-wide-leg-sweatpants-burgundy",
+      "variants": [
+        {
+          "id": "mavin-v-54094771978552",
+          "source_variant_id": 54094771978552,
+          "options": {
+            "Color": "Burgundy",
+            "Size": "S"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 2,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/essential-wide-leg-sweatpants-burgundy-01.jpg?v=1796823428"
+        },
+        {
+          "id": "mavin-v-54094772011320",
+          "source_variant_id": 54094772011320,
+          "options": {
+            "Color": "Burgundy",
+            "Size": "M"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 3,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/essential-wide-leg-sweatpants-burgundy-01.jpg?v=1796823428"
+        },
+        {
+          "id": "mavin-v-54094772044088",
+          "source_variant_id": 54094772044088,
+          "options": {
+            "Color": "Burgundy",
+            "Size": "L"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 11,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/essential-wide-leg-sweatpants-burgundy-01.jpg?v=1796823428"
+        },
+        {
+          "id": "mavin-v-54094772076856",
+          "source_variant_id": 54094772076856,
+          "options": {
+            "Color": "Burgundy",
+            "Size": "XL"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 2,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/essential-wide-leg-sweatpants-burgundy-01.jpg?v=1796823428"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11100470149432",
+      "source_product_id": 11100470149432,
+      "title": "Essential Stripe Sweatpants",
+      "category": "pants",
+      "category_ar": "بنطلون",
+      "source_product_type": "Sweatpants",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "Charcoal",
+        "NEW",
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/essential-wide-leg-sweatpants-charcoal-01.jpg?v=1796823428",
+      "source_url": "https://www.mavin-wear.com/products/essential-wide-leg-sweatpants-charcoal",
+      "variants": [
+        {
+          "id": "mavin-v-54094771749176",
+          "source_variant_id": 54094771749176,
+          "options": {
+            "Color": "Charcoal",
+            "Size": "S"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 12,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/essential-wide-leg-sweatpants-charcoal-01.jpg?v=1796823428"
+        },
+        {
+          "id": "mavin-v-54094771781944",
+          "source_variant_id": 54094771781944,
+          "options": {
+            "Color": "Charcoal",
+            "Size": "M"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 9,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/essential-wide-leg-sweatpants-charcoal-01.jpg?v=1796823428"
+        },
+        {
+          "id": "mavin-v-54094771814712",
+          "source_variant_id": 54094771814712,
+          "options": {
+            "Color": "Charcoal",
+            "Size": "L"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 7,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/essential-wide-leg-sweatpants-charcoal-01.jpg?v=1796823428"
+        },
+        {
+          "id": "mavin-v-54094771847480",
+          "source_variant_id": 54094771847480,
+          "options": {
+            "Color": "Charcoal",
+            "Size": "XL"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 9,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/essential-wide-leg-sweatpants-charcoal-01.jpg?v=1796823428"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11097290506552",
+      "source_product_id": 11097290506552,
+      "title": "Reaper Washed Skull Hoodie",
+      "category": "hoodie",
+      "category_ar": "هودي",
+      "source_product_type": "Hoodie",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/reaper-washed-skull-hoodie-black-02.jpg?v=1796823427",
+      "source_url": "https://www.mavin-wear.com/products/reaper-skull-hoodie",
+      "variants": [
+        {
+          "id": "mavin-v-54083672375608",
+          "source_variant_id": 54083672375608,
+          "options": {
+            "Color": "Black",
+            "Size": "S"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 7,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/reaper-washed-skull-hoodie-black-01.jpg?v=1796823427"
+        },
+        {
+          "id": "mavin-v-54083672408376",
+          "source_variant_id": 54083672408376,
+          "options": {
+            "Color": "Black",
+            "Size": "M"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 12,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/reaper-washed-skull-hoodie-black-01.jpg?v=1796823427"
+        },
+        {
+          "id": "mavin-v-54083672441144",
+          "source_variant_id": 54083672441144,
+          "options": {
+            "Color": "Black",
+            "Size": "L"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 10,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/reaper-washed-skull-hoodie-black-01.jpg?v=1796823427"
+        },
+        {
+          "id": "mavin-v-54083672473912",
+          "source_variant_id": 54083672473912,
+          "options": {
+            "Color": "Black",
+            "Size": "XL"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 3,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/reaper-washed-skull-hoodie-black-01.jpg?v=1796823427"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11022692647224",
+      "source_product_id": 11022692647224,
+      "title": "Terrain Camo Sweatpants",
+      "category": "pants",
+      "category_ar": "بنطلون",
+      "source_product_type": "Sweatpants",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/terrain-camo-sweatpants-grey-v2-01.jpg?v=1796471052",
+      "source_url": "https://www.mavin-wear.com/products/rotary-camo-pants-1",
+      "variants": [
+        {
+          "id": "mavin-v-53811152552248",
+          "source_variant_id": 53811152552248,
+          "options": {
+            "Color": "Grey",
+            "Size": "S"
+          },
+          "price_egp": 1190.0,
+          "compare_at_price_egp": 1190.0,
+          "source_available": true,
+          "mock_stock": 1,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/terrain-camo-sweatpants-grey-v2-01.jpg?v=1796471052"
+        },
+        {
+          "id": "mavin-v-53811152585016",
+          "source_variant_id": 53811152585016,
+          "options": {
+            "Color": "Grey",
+            "Size": "M"
+          },
+          "price_egp": 1190.0,
+          "compare_at_price_egp": 1190.0,
+          "source_available": true,
+          "mock_stock": 9,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/terrain-camo-sweatpants-grey-v2-01.jpg?v=1796471052"
+        },
+        {
+          "id": "mavin-v-53811152617784",
+          "source_variant_id": 53811152617784,
+          "options": {
+            "Color": "Grey",
+            "Size": "L"
+          },
+          "price_egp": 1190.0,
+          "compare_at_price_egp": 1190.0,
+          "source_available": true,
+          "mock_stock": 3,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/terrain-camo-sweatpants-grey-v2-01.jpg?v=1796471052"
+        },
+        {
+          "id": "mavin-v-53811152650552",
+          "source_variant_id": 53811152650552,
+          "options": {
+            "Color": "Grey",
+            "Size": "XL"
+          },
+          "price_egp": 1190.0,
+          "compare_at_price_egp": 1190.0,
+          "source_available": true,
+          "mock_stock": 7,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/terrain-camo-sweatpants-grey-v2-01.jpg?v=1796471052"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11022655029560",
+      "source_product_id": 11022655029560,
+      "title": "Knockout Boxing Hoodie",
+      "category": "hoodie",
+      "category_ar": "هودي",
+      "source_product_type": "Hoodie",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/knockout-boxing-hoodie-black-03.jpg?v=1796331513",
+      "source_url": "https://www.mavin-wear.com/products/knockout-boxing-hoodie",
+      "variants": [
+        {
+          "id": "mavin-v-53811095994680",
+          "source_variant_id": 53811095994680,
+          "options": {
+            "Color": "Black",
+            "Size": "S"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 3,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/knockout-boxing-hoodie-black-01.jpg?v=1796331513"
+        },
+        {
+          "id": "mavin-v-53811096027448",
+          "source_variant_id": 53811096027448,
+          "options": {
+            "Color": "Black",
+            "Size": "M"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 10,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/knockout-boxing-hoodie-black-01.jpg?v=1796331513"
+        },
+        {
+          "id": "mavin-v-53811096060216",
+          "source_variant_id": 53811096060216,
+          "options": {
+            "Color": "Black",
+            "Size": "L"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 8,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/knockout-boxing-hoodie-black-01.jpg?v=1796331513"
+        },
+        {
+          "id": "mavin-v-53811096092984",
+          "source_variant_id": 53811096092984,
+          "options": {
+            "Color": "Black",
+            "Size": "XL"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 2,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/knockout-boxing-hoodie-black-01.jpg?v=1796331513"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11022655062328",
+      "source_product_id": 11022655062328,
+      "title": "Ronin Sleeve Hoodie",
+      "category": "hoodie",
+      "category_ar": "هودي",
+      "source_product_type": "Hoodie",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/ronin-sleeve-print-hoodie-black-02.jpg?v=1796331513",
+      "source_url": "https://www.mavin-wear.com/products/ronin-sleeve-print-hoodie",
+      "variants": [
+        {
+          "id": "mavin-v-53811096125752",
+          "source_variant_id": 53811096125752,
+          "options": {
+            "Color": "Black",
+            "Size": "S"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 11,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/ronin-sleeve-print-hoodie-black-01.jpg?v=1796331512"
+        },
+        {
+          "id": "mavin-v-53811096158520",
+          "source_variant_id": 53811096158520,
+          "options": {
+            "Color": "Black",
+            "Size": "M"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 4,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/ronin-sleeve-print-hoodie-black-01.jpg?v=1796331512"
+        },
+        {
+          "id": "mavin-v-53811096191288",
+          "source_variant_id": 53811096191288,
+          "options": {
+            "Color": "Black",
+            "Size": "L"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 4,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/ronin-sleeve-print-hoodie-black-01.jpg?v=1796331512"
+        },
+        {
+          "id": "mavin-v-53811096224056",
+          "source_variant_id": 53811096224056,
+          "options": {
+            "Color": "Black",
+            "Size": "XL"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": false,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/ronin-sleeve-print-hoodie-black-01.jpg?v=1796331512"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11022691434808",
+      "source_product_id": 11022691434808,
+      "title": "Terrain Camo Sweatpants",
+      "category": "pants",
+      "category_ar": "بنطلون",
+      "source_product_type": "Sweatpants",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/terrain-camo-sweatpants-olive-01.jpg?v=1796045485",
+      "source_url": "https://www.mavin-wear.com/products/rotary-camo-pants",
+      "variants": [
+        {
+          "id": "mavin-v-53811151044920",
+          "source_variant_id": 53811151044920,
+          "options": {
+            "Color": "Olive",
+            "Size": "S"
+          },
+          "price_egp": 1190.0,
+          "compare_at_price_egp": 1190.0,
+          "source_available": true,
+          "mock_stock": 6,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/terrain-camo-sweatpants-olive-01.jpg?v=1796045485"
+        },
+        {
+          "id": "mavin-v-53811151077688",
+          "source_variant_id": 53811151077688,
+          "options": {
+            "Color": "Olive",
+            "Size": "M"
+          },
+          "price_egp": 1190.0,
+          "compare_at_price_egp": 1190.0,
+          "source_available": true,
+          "mock_stock": 2,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/terrain-camo-sweatpants-olive-01.jpg?v=1796045485"
+        },
+        {
+          "id": "mavin-v-53811151110456",
+          "source_variant_id": 53811151110456,
+          "options": {
+            "Color": "Olive",
+            "Size": "L"
+          },
+          "price_egp": 1190.0,
+          "compare_at_price_egp": 1190.0,
+          "source_available": true,
+          "mock_stock": 6,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/terrain-camo-sweatpants-olive-01.jpg?v=1796045485"
+        },
+        {
+          "id": "mavin-v-53811151143224",
+          "source_variant_id": 53811151143224,
+          "options": {
+            "Color": "Olive",
+            "Size": "XL"
+          },
+          "price_egp": 1190.0,
+          "compare_at_price_egp": 1190.0,
+          "source_available": true,
+          "mock_stock": 8,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/terrain-camo-sweatpants-olive-01.jpg?v=1796045485"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11022665122104",
+      "source_product_id": 11022665122104,
+      "title": "Varsity Stripe Sweatpants",
+      "category": "pants",
+      "category_ar": "بنطلون",
+      "source_product_type": "Pants",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/varsity-stripe-sweatpants-black-v2-02.jpg?v=1796050281",
+      "source_url": "https://www.mavin-wear.com/products/varsity-stripe-sweatpants-black",
+      "variants": [
+        {
+          "id": "mavin-v-53811112935736",
+          "source_variant_id": 53811112935736,
+          "options": {
+            "Color": "Black",
+            "Size": "S"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 11,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/varsity-stripe-sweatpants-black-v2-01.jpg?v=1796050281"
+        },
+        {
+          "id": "mavin-v-53811112968504",
+          "source_variant_id": 53811112968504,
+          "options": {
+            "Color": "Black",
+            "Size": "M"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 8,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/varsity-stripe-sweatpants-black-v2-01.jpg?v=1796050281"
+        },
+        {
+          "id": "mavin-v-53811113001272",
+          "source_variant_id": 53811113001272,
+          "options": {
+            "Color": "Black",
+            "Size": "L"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 2,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/varsity-stripe-sweatpants-black-v2-01.jpg?v=1796050281"
+        },
+        {
+          "id": "mavin-v-53811113034040",
+          "source_variant_id": 53811113034040,
+          "options": {
+            "Color": "Black",
+            "Size": "XL"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/varsity-stripe-sweatpants-black-v2-01.jpg?v=1796050281"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-10237100294456",
+      "source_product_id": 10237100294456,
+      "title": "Stealth Stripe Jacket",
+      "category": "hoodie",
+      "category_ar": "هودي",
+      "source_product_type": "Hoodie",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "Black",
+        "bogo",
+        "br-aging",
+        "Buy 1 Get 1 Free",
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-stripe-jacket-black-v2-02.jpg?v=1796065881",
+      "source_url": "https://www.mavin-wear.com/products/stealth-stripe-jacket-1",
+      "variants": [
+        {
+          "id": "mavin-v-51303491993912",
+          "source_variant_id": 51303491993912,
+          "options": {
+            "Color": "Black",
+            "Size": "S"
+          },
+          "price_egp": 1160.0,
+          "compare_at_price_egp": 1160.0,
+          "source_available": true,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-stripe-jacket-black-v2-01.jpg?v=1796065881"
+        },
+        {
+          "id": "mavin-v-51303492026680",
+          "source_variant_id": 51303492026680,
+          "options": {
+            "Color": "Black",
+            "Size": "M"
+          },
+          "price_egp": 1160.0,
+          "compare_at_price_egp": 1160.0,
+          "source_available": false,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-stripe-jacket-black-v2-01.jpg?v=1796065881"
+        },
+        {
+          "id": "mavin-v-51303492059448",
+          "source_variant_id": 51303492059448,
+          "options": {
+            "Color": "Black",
+            "Size": "L"
+          },
+          "price_egp": 1160.0,
+          "compare_at_price_egp": 1160.0,
+          "source_available": false,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-stripe-jacket-black-v2-01.jpg?v=1796065881"
+        },
+        {
+          "id": "mavin-v-51303492092216",
+          "source_variant_id": 51303492092216,
+          "options": {
+            "Color": "Black",
+            "Size": "XL"
+          },
+          "price_egp": 1160.0,
+          "compare_at_price_egp": 1160.0,
+          "source_available": false,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-stripe-jacket-black-v2-01.jpg?v=1796065881"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-10186225910072",
+      "source_product_id": 10186225910072,
+      "title": "Stealth Stripe Sweatpants",
+      "category": "pants",
+      "category_ar": "بنطلون",
+      "source_product_type": "Sweatpants",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "Black",
+        "NEW",
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-stripe-sweatpants-black-v2-02.jpg?v=1796065881",
+      "source_url": "https://www.mavin-wear.com/products/essential-stripe-sweatpants-1-2",
+      "variants": [
+        {
+          "id": "mavin-v-51138036924728",
+          "source_variant_id": 51138036924728,
+          "options": {
+            "Color": "Black",
+            "Size": "S"
+          },
+          "price_egp": 1120.0,
+          "compare_at_price_egp": 1120.0,
+          "source_available": true,
+          "mock_stock": 1,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-stripe-sweatpants-black-v2-01.jpg?v=1796065882"
+        },
+        {
+          "id": "mavin-v-51138036957496",
+          "source_variant_id": 51138036957496,
+          "options": {
+            "Color": "Black",
+            "Size": "M"
+          },
+          "price_egp": 1120.0,
+          "compare_at_price_egp": 1120.0,
+          "source_available": true,
+          "mock_stock": 2,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-stripe-sweatpants-black-v2-01.jpg?v=1796065882"
+        },
+        {
+          "id": "mavin-v-51138036990264",
+          "source_variant_id": 51138036990264,
+          "options": {
+            "Color": "Black",
+            "Size": "L"
+          },
+          "price_egp": 1120.0,
+          "compare_at_price_egp": 1120.0,
+          "source_available": true,
+          "mock_stock": 6,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-stripe-sweatpants-black-v2-01.jpg?v=1796065882"
+        },
+        {
+          "id": "mavin-v-51138037023032",
+          "source_variant_id": 51138037023032,
+          "options": {
+            "Color": "Black",
+            "Size": "XL"
+          },
+          "price_egp": 1120.0,
+          "compare_at_price_egp": 1120.0,
+          "source_available": true,
+          "mock_stock": 3,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-stripe-sweatpants-black-v2-01.jpg?v=1796065882"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11022661747000",
+      "source_product_id": 11022661747000,
+      "title": "Varsity Stripe Zip-Up",
+      "category": "jacket",
+      "category_ar": "جاكيت",
+      "source_product_type": "Jacket",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/varsity-stripe-zip-up-black-02.jpg?v=1796036390",
+      "source_url": "https://www.mavin-wear.com/products/varsity-stripe-zip-up-black",
+      "variants": [
+        {
+          "id": "mavin-v-53811108905272",
+          "source_variant_id": 53811108905272,
+          "options": {
+            "Color": "Black",
+            "Size": "S"
+          },
+          "price_egp": 1140.0,
+          "compare_at_price_egp": 1140.0,
+          "source_available": true,
+          "mock_stock": 7,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/varsity-stripe-zip-up-black-01.jpg?v=1796036390"
+        },
+        {
+          "id": "mavin-v-53811108938040",
+          "source_variant_id": 53811108938040,
+          "options": {
+            "Color": "Black",
+            "Size": "M"
+          },
+          "price_egp": 1140.0,
+          "compare_at_price_egp": 1140.0,
+          "source_available": true,
+          "mock_stock": 1,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/varsity-stripe-zip-up-black-01.jpg?v=1796036390"
+        },
+        {
+          "id": "mavin-v-53811108970808",
+          "source_variant_id": 53811108970808,
+          "options": {
+            "Color": "Black",
+            "Size": "L"
+          },
+          "price_egp": 1140.0,
+          "compare_at_price_egp": 1140.0,
+          "source_available": true,
+          "mock_stock": 5,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/varsity-stripe-zip-up-black-01.jpg?v=1796036390"
+        },
+        {
+          "id": "mavin-v-53811109003576",
+          "source_variant_id": 53811109003576,
+          "options": {
+            "Color": "Black",
+            "Size": "XL"
+          },
+          "price_egp": 1140.0,
+          "compare_at_price_egp": 1140.0,
+          "source_available": false,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/varsity-stripe-zip-up-black-01.jpg?v=1796036390"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11055964487992",
+      "source_product_id": 11055964487992,
+      "title": "Vanguard Washed Hoodie",
+      "category": "hoodie",
+      "category_ar": "هودي",
+      "source_product_type": "Hoodie",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/vanguard-logo-hoodie-black-03-back.jpg?v=1796001533",
+      "source_url": "https://www.mavin-wear.com/products/vanguard-washed-hoodie",
+      "variants": [
+        {
+          "id": "mavin-v-53953638990136",
+          "source_variant_id": 53953638990136,
+          "options": {
+            "Color": "Black",
+            "Size": "S"
+          },
+          "price_egp": 981.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 2,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/vanguard-logo-hoodie-black-01-front.jpg?v=1796001533"
+        },
+        {
+          "id": "mavin-v-53953639350584",
+          "source_variant_id": 53953639350584,
+          "options": {
+            "Color": "Black",
+            "Size": "M"
+          },
+          "price_egp": 981.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 3,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/vanguard-logo-hoodie-black-01-front.jpg?v=1796001533"
+        },
+        {
+          "id": "mavin-v-53953639383352",
+          "source_variant_id": 53953639383352,
+          "options": {
+            "Color": "Black",
+            "Size": "L"
+          },
+          "price_egp": 981.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 10,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/vanguard-logo-hoodie-black-01-front.jpg?v=1796001533"
+        },
+        {
+          "id": "mavin-v-53953639416120",
+          "source_variant_id": 53953639416120,
+          "options": {
+            "Color": "Black",
+            "Size": "XL"
+          },
+          "price_egp": 981.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 3,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/vanguard-logo-hoodie-black-01-front.jpg?v=1796001533"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11022654898488",
+      "source_product_id": 11022654898488,
+      "title": "Emblem Oversized Zip-Up",
+      "category": "zipup",
+      "category_ar": "زيب أب",
+      "source_product_type": "Zip-Up",
+      "fit_inferred": "oversized",
+      "season_inferred": "winter",
+      "tags": [
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/emblem-oversized-zip-up-black-04-back-34.jpg?v=1795703809",
+      "source_url": "https://www.mavin-wear.com/products/emblem-oversized-zip-up",
+      "variants": [
+        {
+          "id": "mavin-v-53811095470392",
+          "source_variant_id": 53811095470392,
+          "options": {
+            "Color": "Black",
+            "Size": "S"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/emblem-oversized-zip-up-black-03-angled-34.jpg?v=1795703809"
+        },
+        {
+          "id": "mavin-v-53811095503160",
+          "source_variant_id": 53811095503160,
+          "options": {
+            "Color": "Black",
+            "Size": "M"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 7,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/emblem-oversized-zip-up-black-03-angled-34.jpg?v=1795703809"
+        },
+        {
+          "id": "mavin-v-53811095535928",
+          "source_variant_id": 53811095535928,
+          "options": {
+            "Color": "Black",
+            "Size": "L"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/emblem-oversized-zip-up-black-03-angled-34.jpg?v=1795703809"
+        },
+        {
+          "id": "mavin-v-53811095568696",
+          "source_variant_id": 53811095568696,
+          "options": {
+            "Color": "Black",
+            "Size": "XL"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 6,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/emblem-oversized-zip-up-black-03-angled-34.jpg?v=1795703809"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11022691696952",
+      "source_product_id": 11022691696952,
+      "title": "Terrain Camo Jacket",
+      "category": "jacket",
+      "category_ar": "جاكيت",
+      "source_product_type": "Jacket",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/terrain-camo-jacket-grey-03-angled-34.jpg?v=1795703910",
+      "source_url": "https://www.mavin-wear.com/products/terrain-print-jacket-2",
+      "variants": [
+        {
+          "id": "mavin-v-53811151470904",
+          "source_variant_id": 53811151470904,
+          "options": {
+            "Color": "Grey",
+            "Size": "S"
+          },
+          "price_egp": 1590.0,
+          "compare_at_price_egp": 1590.0,
+          "source_available": true,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/terrain-camo-jacket-grey-03-angled-34.jpg?v=1795703910"
+        },
+        {
+          "id": "mavin-v-53811151503672",
+          "source_variant_id": 53811151503672,
+          "options": {
+            "Color": "Grey",
+            "Size": "M"
+          },
+          "price_egp": 1590.0,
+          "compare_at_price_egp": 1590.0,
+          "source_available": false,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/terrain-camo-jacket-grey-03-angled-34.jpg?v=1795703910"
+        },
+        {
+          "id": "mavin-v-53811151536440",
+          "source_variant_id": 53811151536440,
+          "options": {
+            "Color": "Grey",
+            "Size": "L"
+          },
+          "price_egp": 1590.0,
+          "compare_at_price_egp": 1590.0,
+          "source_available": true,
+          "mock_stock": 5,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/terrain-camo-jacket-grey-03-angled-34.jpg?v=1795703910"
+        },
+        {
+          "id": "mavin-v-53811151569208",
+          "source_variant_id": 53811151569208,
+          "options": {
+            "Color": "Grey",
+            "Size": "XL"
+          },
+          "price_egp": 1590.0,
+          "compare_at_price_egp": 1590.0,
+          "source_available": false,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/terrain-camo-jacket-grey-03-angled-34.jpg?v=1795703910"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11022690517304",
+      "source_product_id": 11022690517304,
+      "title": "Terrain Camo Jacket",
+      "category": "jacket",
+      "category_ar": "جاكيت",
+      "source_product_type": "Jacket",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/terrain-camo-jacket-olive-01-front-34.jpg?v=1795703909",
+      "source_url": "https://www.mavin-wear.com/products/terrain-print-jacket",
+      "variants": [
+        {
+          "id": "mavin-v-53811149537592",
+          "source_variant_id": 53811149537592,
+          "options": {
+            "Color": "Olive",
+            "Size": "S"
+          },
+          "price_egp": 1590.0,
+          "compare_at_price_egp": 1590.0,
+          "source_available": true,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/terrain-camo-jacket-olive-01-front-34.jpg?v=1795703909"
+        },
+        {
+          "id": "mavin-v-53811149570360",
+          "source_variant_id": 53811149570360,
+          "options": {
+            "Color": "Olive",
+            "Size": "M"
+          },
+          "price_egp": 1590.0,
+          "compare_at_price_egp": 1590.0,
+          "source_available": true,
+          "mock_stock": 10,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/terrain-camo-jacket-olive-01-front-34.jpg?v=1795703909"
+        },
+        {
+          "id": "mavin-v-53811149603128",
+          "source_variant_id": 53811149603128,
+          "options": {
+            "Color": "Olive",
+            "Size": "L"
+          },
+          "price_egp": 1590.0,
+          "compare_at_price_egp": 1590.0,
+          "source_available": true,
+          "mock_stock": 7,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/terrain-camo-jacket-olive-01-front-34.jpg?v=1795703909"
+        },
+        {
+          "id": "mavin-v-53811149635896",
+          "source_variant_id": 53811149635896,
+          "options": {
+            "Color": "Olive",
+            "Size": "XL"
+          },
+          "price_egp": 1590.0,
+          "compare_at_price_egp": 1590.0,
+          "source_available": false,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/terrain-camo-jacket-olive-01-front-34.jpg?v=1795703909"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11022687568184",
+      "source_product_id": 11022687568184,
+      "title": "Rival Crewneck",
+      "category": "sweatshirt",
+      "category_ar": "سويت شيرت",
+      "source_product_type": "Crewneck",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/rival-boxy-crew-black-03-angled-34.jpg?v=1795703909",
+      "source_url": "https://www.mavin-wear.com/products/rival-boxy-crew-5",
+      "variants": [
+        {
+          "id": "mavin-v-53811144720696",
+          "source_variant_id": 53811144720696,
+          "options": {
+            "Color": "Black",
+            "Size": "S"
+          },
+          "price_egp": 990.0,
+          "compare_at_price_egp": 990.0,
+          "source_available": true,
+          "mock_stock": 12,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/rival-boxy-crew-black-03-angled-34.jpg?v=1795703909"
+        },
+        {
+          "id": "mavin-v-53811144753464",
+          "source_variant_id": 53811144753464,
+          "options": {
+            "Color": "Black",
+            "Size": "M"
+          },
+          "price_egp": 990.0,
+          "compare_at_price_egp": 990.0,
+          "source_available": false,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/rival-boxy-crew-black-03-angled-34.jpg?v=1795703909"
+        },
+        {
+          "id": "mavin-v-53811144786232",
+          "source_variant_id": 53811144786232,
+          "options": {
+            "Color": "Black",
+            "Size": "L"
+          },
+          "price_egp": 990.0,
+          "compare_at_price_egp": 990.0,
+          "source_available": false,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/rival-boxy-crew-black-03-angled-34.jpg?v=1795703909"
+        },
+        {
+          "id": "mavin-v-53811144819000",
+          "source_variant_id": 53811144819000,
+          "options": {
+            "Color": "Black",
+            "Size": "XL"
+          },
+          "price_egp": 990.0,
+          "compare_at_price_egp": 990.0,
+          "source_available": false,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/rival-boxy-crew-black-03-angled-34.jpg?v=1795703909"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11022687502648",
+      "source_product_id": 11022687502648,
+      "title": "Rival Crewneck",
+      "category": "sweatshirt",
+      "category_ar": "سويت شيرت",
+      "source_product_type": "Crewneck",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/rival-boxy-crew-green-03-angled-34.jpg?v=1795703909",
+      "source_url": "https://www.mavin-wear.com/products/rival-boxy-crew-4",
+      "variants": [
+        {
+          "id": "mavin-v-53811144458552",
+          "source_variant_id": 53811144458552,
+          "options": {
+            "Color": "Green",
+            "Size": "S"
+          },
+          "price_egp": 990.0,
+          "compare_at_price_egp": 990.0,
+          "source_available": false,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/rival-boxy-crew-green-03-angled-34.jpg?v=1795703909"
+        },
+        {
+          "id": "mavin-v-53811144491320",
+          "source_variant_id": 53811144491320,
+          "options": {
+            "Color": "Green",
+            "Size": "M"
+          },
+          "price_egp": 990.0,
+          "compare_at_price_egp": 990.0,
+          "source_available": false,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/rival-boxy-crew-green-03-angled-34.jpg?v=1795703909"
+        },
+        {
+          "id": "mavin-v-53811144524088",
+          "source_variant_id": 53811144524088,
+          "options": {
+            "Color": "Green",
+            "Size": "L"
+          },
+          "price_egp": 990.0,
+          "compare_at_price_egp": 990.0,
+          "source_available": false,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/rival-boxy-crew-green-03-angled-34.jpg?v=1795703909"
+        },
+        {
+          "id": "mavin-v-53811144556856",
+          "source_variant_id": 53811144556856,
+          "options": {
+            "Color": "Green",
+            "Size": "XL"
+          },
+          "price_egp": 990.0,
+          "compare_at_price_egp": 990.0,
+          "source_available": false,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/rival-boxy-crew-green-03-angled-34.jpg?v=1795703909"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11022687306040",
+      "source_product_id": 11022687306040,
+      "title": "Rival Crewneck",
+      "category": "sweatshirt",
+      "category_ar": "سويت شيرت",
+      "source_product_type": "Crewneck",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/rival-boxy-crew-cream-x-green-01-front-34.jpg?v=1795703909",
+      "source_url": "https://www.mavin-wear.com/products/rival-boxy-crew-1",
+      "variants": [
+        {
+          "id": "mavin-v-53811143967032",
+          "source_variant_id": 53811143967032,
+          "options": {
+            "Color": "Cream x Green",
+            "Size": "S"
+          },
+          "price_egp": 920.0,
+          "compare_at_price_egp": 920.0,
+          "source_available": true,
+          "mock_stock": 7,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/rival-boxy-crew-cream-x-green-01-front-34.jpg?v=1795703909"
+        },
+        {
+          "id": "mavin-v-53811143999800",
+          "source_variant_id": 53811143999800,
+          "options": {
+            "Color": "Cream x Green",
+            "Size": "M"
+          },
+          "price_egp": 920.0,
+          "compare_at_price_egp": 920.0,
+          "source_available": true,
+          "mock_stock": 2,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/rival-boxy-crew-cream-x-green-01-front-34.jpg?v=1795703909"
+        },
+        {
+          "id": "mavin-v-53811144032568",
+          "source_variant_id": 53811144032568,
+          "options": {
+            "Color": "Cream x Green",
+            "Size": "L"
+          },
+          "price_egp": 920.0,
+          "compare_at_price_egp": 920.0,
+          "source_available": true,
+          "mock_stock": 9,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/rival-boxy-crew-cream-x-green-01-front-34.jpg?v=1795703909"
+        },
+        {
+          "id": "mavin-v-53811144065336",
+          "source_variant_id": 53811144065336,
+          "options": {
+            "Color": "Cream x Green",
+            "Size": "XL"
+          },
+          "price_egp": 920.0,
+          "compare_at_price_egp": 920.0,
+          "source_available": false,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/rival-boxy-crew-cream-x-green-01-front-34.jpg?v=1795703909"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11022685962552",
+      "source_product_id": 11022685962552,
+      "title": "Rival Crewneck",
+      "category": "sweatshirt",
+      "category_ar": "سويت شيرت",
+      "source_product_type": "Crewneck",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/rival-crewneck-black-x-off-white-v2-01.jpg?v=1796670975",
+      "source_url": "https://www.mavin-wear.com/products/rival-boxy-crew",
+      "variants": [
+        {
+          "id": "mavin-v-53811142066488",
+          "source_variant_id": 53811142066488,
+          "options": {
+            "Color": "Black x Off-White",
+            "Size": "S"
+          },
+          "price_egp": 990.0,
+          "compare_at_price_egp": 990.0,
+          "source_available": true,
+          "mock_stock": 11,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/rival-crewneck-black-x-off-white-v2-01.jpg?v=1796670975"
+        },
+        {
+          "id": "mavin-v-53811142099256",
+          "source_variant_id": 53811142099256,
+          "options": {
+            "Color": "Black x Off-White",
+            "Size": "M"
+          },
+          "price_egp": 990.0,
+          "compare_at_price_egp": 990.0,
+          "source_available": true,
+          "mock_stock": 7,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/rival-crewneck-black-x-off-white-v2-01.jpg?v=1796670975"
+        },
+        {
+          "id": "mavin-v-53811142132024",
+          "source_variant_id": 53811142132024,
+          "options": {
+            "Color": "Black x Off-White",
+            "Size": "L"
+          },
+          "price_egp": 990.0,
+          "compare_at_price_egp": 990.0,
+          "source_available": false,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/rival-crewneck-black-x-off-white-v2-01.jpg?v=1796670975"
+        },
+        {
+          "id": "mavin-v-53811142164792",
+          "source_variant_id": 53811142164792,
+          "options": {
+            "Color": "Black x Off-White",
+            "Size": "XL"
+          },
+          "price_egp": 990.0,
+          "compare_at_price_egp": 990.0,
+          "source_available": false,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/rival-crewneck-black-x-off-white-v2-01.jpg?v=1796670975"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11022670037304",
+      "source_product_id": 11022670037304,
+      "title": "Stealth Contrast Hoodie",
+      "category": "hoodie",
+      "category_ar": "هودي",
+      "source_product_type": "Hoodie",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-contrast-hoodie-black-x-white-01-front-34.jpg?v=1795703908",
+      "source_url": "https://www.mavin-wear.com/products/stealth-contrast-hoodie-2",
+      "variants": [
+        {
+          "id": "mavin-v-53811119489336",
+          "source_variant_id": 53811119489336,
+          "options": {
+            "Color": "Black x White",
+            "Size": "S"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 9,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-contrast-hoodie-black-x-white-01-front-34.jpg?v=1795703908"
+        },
+        {
+          "id": "mavin-v-53811119522104",
+          "source_variant_id": 53811119522104,
+          "options": {
+            "Color": "Black x White",
+            "Size": "M"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 4,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-contrast-hoodie-black-x-white-01-front-34.jpg?v=1795703908"
+        },
+        {
+          "id": "mavin-v-53811119554872",
+          "source_variant_id": 53811119554872,
+          "options": {
+            "Color": "Black x White",
+            "Size": "L"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 7,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-contrast-hoodie-black-x-white-01-front-34.jpg?v=1795703908"
+        },
+        {
+          "id": "mavin-v-53811119587640",
+          "source_variant_id": 53811119587640,
+          "options": {
+            "Color": "Black x White",
+            "Size": "XL"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": false,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-contrast-hoodie-black-x-white-01-front-34.jpg?v=1795703908"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11022669971768",
+      "source_product_id": 11022669971768,
+      "title": "Stealth Contrast Hoodie",
+      "category": "hoodie",
+      "category_ar": "هودي",
+      "source_product_type": "Hoodie",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-contrast-hoodie-black-x-red-03-angled-34.jpg?v=1795703862",
+      "source_url": "https://www.mavin-wear.com/products/stealth-contrast-hoodie-1",
+      "variants": [
+        {
+          "id": "mavin-v-53811119325496",
+          "source_variant_id": 53811119325496,
+          "options": {
+            "Color": "Black x Red",
+            "Size": "S"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 2,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-contrast-hoodie-black-x-red-01-front-34.jpg?v=1795703862"
+        },
+        {
+          "id": "mavin-v-53811119358264",
+          "source_variant_id": 53811119358264,
+          "options": {
+            "Color": "Black x Red",
+            "Size": "M"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-contrast-hoodie-black-x-red-01-front-34.jpg?v=1795703862"
+        },
+        {
+          "id": "mavin-v-53811119391032",
+          "source_variant_id": 53811119391032,
+          "options": {
+            "Color": "Black x Red",
+            "Size": "L"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 11,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-contrast-hoodie-black-x-red-01-front-34.jpg?v=1795703862"
+        },
+        {
+          "id": "mavin-v-53811119423800",
+          "source_variant_id": 53811119423800,
+          "options": {
+            "Color": "Black x Red",
+            "Size": "XL"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": false,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-contrast-hoodie-black-x-red-01-front-34.jpg?v=1795703862"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11022669906232",
+      "source_product_id": 11022669906232,
+      "title": "Stealth Contrast Hoodie",
+      "category": "hoodie",
+      "category_ar": "هودي",
+      "source_product_type": "Hoodie",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-contrast-hoodie-black-x-yellow-03-angled-34.jpg?v=1795703862",
+      "source_url": "https://www.mavin-wear.com/products/stealth-contrast-hoodie",
+      "variants": [
+        {
+          "id": "mavin-v-53811119161656",
+          "source_variant_id": 53811119161656,
+          "options": {
+            "Color": "Black x Yellow",
+            "Size": "S"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 1,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-contrast-hoodie-black-x-yellow-03-angled-34.jpg?v=1795703862"
+        },
+        {
+          "id": "mavin-v-53811119194424",
+          "source_variant_id": 53811119194424,
+          "options": {
+            "Color": "Black x Yellow",
+            "Size": "M"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 5,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-contrast-hoodie-black-x-yellow-03-angled-34.jpg?v=1795703862"
+        },
+        {
+          "id": "mavin-v-53811119227192",
+          "source_variant_id": 53811119227192,
+          "options": {
+            "Color": "Black x Yellow",
+            "Size": "L"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 7,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-contrast-hoodie-black-x-yellow-03-angled-34.jpg?v=1795703862"
+        },
+        {
+          "id": "mavin-v-53811119259960",
+          "source_variant_id": 53811119259960,
+          "options": {
+            "Color": "Black x Yellow",
+            "Size": "XL"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": false,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-contrast-hoodie-black-x-yellow-03-angled-34.jpg?v=1795703862"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11022668005688",
+      "source_product_id": 11022668005688,
+      "title": "Stealth Terry Sweatpants",
+      "category": "pants",
+      "category_ar": "بنطلون",
+      "source_product_type": "Pants",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-terry-sweatpants-black-x-white-03-angled-34.jpg?v=1795703862",
+      "source_url": "https://www.mavin-wear.com/products/stealth-terry-sweatpants-4",
+      "variants": [
+        {
+          "id": "mavin-v-53811116900664",
+          "source_variant_id": 53811116900664,
+          "options": {
+            "Color": "Black x White",
+            "Size": "S"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 2,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-terry-sweatpants-black-x-white-01-front-34.jpg?v=1795703862"
+        },
+        {
+          "id": "mavin-v-53811116933432",
+          "source_variant_id": 53811116933432,
+          "options": {
+            "Color": "Black x White",
+            "Size": "M"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 4,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-terry-sweatpants-black-x-white-01-front-34.jpg?v=1795703862"
+        },
+        {
+          "id": "mavin-v-53811116966200",
+          "source_variant_id": 53811116966200,
+          "options": {
+            "Color": "Black x White",
+            "Size": "L"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 8,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-terry-sweatpants-black-x-white-01-front-34.jpg?v=1795703862"
+        },
+        {
+          "id": "mavin-v-53811116998968",
+          "source_variant_id": 53811116998968,
+          "options": {
+            "Color": "Black x White",
+            "Size": "XL"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 8,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-terry-sweatpants-black-x-white-01-front-34.jpg?v=1795703862"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11022667907384",
+      "source_product_id": 11022667907384,
+      "title": "Stealth Terry Sweatpants",
+      "category": "pants",
+      "category_ar": "بنطلون",
+      "source_product_type": "Pants",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-terry-sweatpants-black-x-red-03-angled-34.jpg?v=1795703862",
+      "source_url": "https://www.mavin-wear.com/products/stealth-terry-sweatpants-3",
+      "variants": [
+        {
+          "id": "mavin-v-53811116736824",
+          "source_variant_id": 53811116736824,
+          "options": {
+            "Color": "Black x Red",
+            "Size": "S"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 3,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-terry-sweatpants-black-x-red-03-angled-34.jpg?v=1795703862"
+        },
+        {
+          "id": "mavin-v-53811116769592",
+          "source_variant_id": 53811116769592,
+          "options": {
+            "Color": "Black x Red",
+            "Size": "M"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 5,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-terry-sweatpants-black-x-red-03-angled-34.jpg?v=1795703862"
+        },
+        {
+          "id": "mavin-v-53811116802360",
+          "source_variant_id": 53811116802360,
+          "options": {
+            "Color": "Black x Red",
+            "Size": "L"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 7,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-terry-sweatpants-black-x-red-03-angled-34.jpg?v=1795703862"
+        },
+        {
+          "id": "mavin-v-53811116835128",
+          "source_variant_id": 53811116835128,
+          "options": {
+            "Color": "Black x Red",
+            "Size": "XL"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-terry-sweatpants-black-x-red-03-angled-34.jpg?v=1795703862"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11022667841848",
+      "source_product_id": 11022667841848,
+      "title": "Stealth Terry Sweatpants",
+      "category": "pants",
+      "category_ar": "بنطلون",
+      "source_product_type": "Pants",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-terry-sweatpants-black-x-yellow-03-angled-34.jpg?v=1795703862",
+      "source_url": "https://www.mavin-wear.com/products/stealth-terry-sweatpants-2",
+      "variants": [
+        {
+          "id": "mavin-v-53811116572984",
+          "source_variant_id": 53811116572984,
+          "options": {
+            "Color": "Black x Yellow",
+            "Size": "S"
+          },
+          "price_egp": 981.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 8,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-terry-sweatpants-black-x-yellow-01-front-34.jpg?v=1795703862"
+        },
+        {
+          "id": "mavin-v-53811116605752",
+          "source_variant_id": 53811116605752,
+          "options": {
+            "Color": "Black x Yellow",
+            "Size": "M"
+          },
+          "price_egp": 981.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 10,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-terry-sweatpants-black-x-yellow-01-front-34.jpg?v=1795703862"
+        },
+        {
+          "id": "mavin-v-53811116638520",
+          "source_variant_id": 53811116638520,
+          "options": {
+            "Color": "Black x Yellow",
+            "Size": "L"
+          },
+          "price_egp": 981.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 6,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-terry-sweatpants-black-x-yellow-01-front-34.jpg?v=1795703862"
+        },
+        {
+          "id": "mavin-v-53811116671288",
+          "source_variant_id": 53811116671288,
+          "options": {
+            "Color": "Black x Yellow",
+            "Size": "XL"
+          },
+          "price_egp": 981.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 5,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-terry-sweatpants-black-x-yellow-01-front-34.jpg?v=1795703862"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11022659748152",
+      "source_product_id": 11022659748152,
+      "title": "Contrast Brushed Sweatpants",
+      "category": "pants",
+      "category_ar": "بنطلون",
+      "source_product_type": "Pants",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/contrast-brushed-sweatpants-black-x-white-01-front-34.jpg?v=1795703862",
+      "source_url": "https://www.mavin-wear.com/products/contrast-brushed-sweatpants",
+      "variants": [
+        {
+          "id": "mavin-v-53811105071416",
+          "source_variant_id": 53811105071416,
+          "options": {
+            "Color": "Black x White",
+            "Size": "S"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 6,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/contrast-brushed-sweatpants-black-x-white-01-front-34.jpg?v=1795703862"
+        },
+        {
+          "id": "mavin-v-53811105104184",
+          "source_variant_id": 53811105104184,
+          "options": {
+            "Color": "Black x White",
+            "Size": "M"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/contrast-brushed-sweatpants-black-x-white-01-front-34.jpg?v=1795703862"
+        },
+        {
+          "id": "mavin-v-53811105136952",
+          "source_variant_id": 53811105136952,
+          "options": {
+            "Color": "Black x White",
+            "Size": "L"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 1,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/contrast-brushed-sweatpants-black-x-white-01-front-34.jpg?v=1795703862"
+        },
+        {
+          "id": "mavin-v-53811105169720",
+          "source_variant_id": 53811105169720,
+          "options": {
+            "Color": "Black x White",
+            "Size": "XL"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 9,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/contrast-brushed-sweatpants-black-x-white-01-front-34.jpg?v=1795703862"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11022658404664",
+      "source_product_id": 11022658404664,
+      "title": "Essential Stripe Zipup",
+      "category": "zipup",
+      "category_ar": "زيب أب",
+      "source_product_type": "Zip-Up",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/essential-stripe-zipup-black-x-grey-v2-02.jpg?v=1796067235",
+      "source_url": "https://www.mavin-wear.com/products/terry-stripe-zip-up",
+      "variants": [
+        {
+          "id": "mavin-v-53811102974264",
+          "source_variant_id": 53811102974264,
+          "options": {
+            "Color": "Black x Grey",
+            "Size": "S"
+          },
+          "price_egp": 1140.0,
+          "compare_at_price_egp": 1140.0,
+          "source_available": true,
+          "mock_stock": 7,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/essential-stripe-zipup-black-x-grey-v2-01.jpg?v=1796067236"
+        },
+        {
+          "id": "mavin-v-53811103007032",
+          "source_variant_id": 53811103007032,
+          "options": {
+            "Color": "Black x Grey",
+            "Size": "M"
+          },
+          "price_egp": 1140.0,
+          "compare_at_price_egp": 1140.0,
+          "source_available": true,
+          "mock_stock": 6,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/essential-stripe-zipup-black-x-grey-v2-01.jpg?v=1796067236"
+        },
+        {
+          "id": "mavin-v-53811103039800",
+          "source_variant_id": 53811103039800,
+          "options": {
+            "Color": "Black x Grey",
+            "Size": "L"
+          },
+          "price_egp": 1140.0,
+          "compare_at_price_egp": 1140.0,
+          "source_available": true,
+          "mock_stock": 6,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/essential-stripe-zipup-black-x-grey-v2-01.jpg?v=1796067236"
+        },
+        {
+          "id": "mavin-v-53811103072568",
+          "source_variant_id": 53811103072568,
+          "options": {
+            "Color": "Black x Grey",
+            "Size": "XL"
+          },
+          "price_egp": 1140.0,
+          "compare_at_price_egp": 1140.0,
+          "source_available": true,
+          "mock_stock": 11,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/essential-stripe-zipup-black-x-grey-v2-01.jpg?v=1796067236"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-10697010053432",
+      "source_product_id": 10697010053432,
+      "title": "Rival Oversized Tank",
+      "category": "tank",
+      "category_ar": "كت كت",
+      "source_product_type": "T-shirt",
+      "fit_inferred": "oversized",
+      "season_inferred": null,
+      "tags": [
+        "NEW"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/s8gto5.jpg?v=1781564640",
+      "source_url": "https://www.mavin-wear.com/products/rival-oversized-tank-1",
+      "variants": [
+        {
+          "id": "mavin-v-52381566173496",
+          "source_variant_id": 52381566173496,
+          "options": {
+            "Color": "Charcoal x Black",
+            "Size": "S"
+          },
+          "price_egp": 550.0,
+          "compare_at_price_egp": 650.0,
+          "source_available": false,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/s8gto5.jpg?v=1781564640"
+        },
+        {
+          "id": "mavin-v-52381566206264",
+          "source_variant_id": 52381566206264,
+          "options": {
+            "Color": "Charcoal x Black",
+            "Size": "M"
+          },
+          "price_egp": 550.0,
+          "compare_at_price_egp": 650.0,
+          "source_available": false,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/s8gto5.jpg?v=1781564640"
+        },
+        {
+          "id": "mavin-v-52381566239032",
+          "source_variant_id": 52381566239032,
+          "options": {
+            "Color": "Charcoal x Black",
+            "Size": "L"
+          },
+          "price_egp": 550.0,
+          "compare_at_price_egp": 650.0,
+          "source_available": false,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/s8gto5.jpg?v=1781564640"
+        },
+        {
+          "id": "mavin-v-52381566271800",
+          "source_variant_id": 52381566271800,
+          "options": {
+            "Color": "Charcoal x Black",
+            "Size": "XL"
+          },
+          "price_egp": 550.0,
+          "compare_at_price_egp": 650.0,
+          "source_available": true,
+          "mock_stock": 12,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/s8gto5.jpg?v=1781564640"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11035038810424",
+      "source_product_id": 11035038810424,
+      "title": "Varsity Mesh Jersey",
+      "category": "jersey",
+      "category_ar": "جيرسي",
+      "source_product_type": "Jersey",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "Dark Grey",
+        "Jersey",
+        "W27 Winter",
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/varsity-mesh-jersey-01-front.webp?v=1795455251",
+      "source_url": "https://www.mavin-wear.com/products/varsity-mesh-jersey",
+      "variants": [
+        {
+          "id": "mavin-v-53856791691576",
+          "source_variant_id": 53856791691576,
+          "options": {
+            "Color": "Dark Grey",
+            "Size": "S"
+          },
+          "price_egp": 650.0,
+          "compare_at_price_egp": 650.0,
+          "source_available": false,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/varsity-mesh-jersey-01-front.webp?v=1795455251"
+        },
+        {
+          "id": "mavin-v-53856791724344",
+          "source_variant_id": 53856791724344,
+          "options": {
+            "Color": "Dark Grey",
+            "Size": "M"
+          },
+          "price_egp": 650.0,
+          "compare_at_price_egp": 650.0,
+          "source_available": true,
+          "mock_stock": 1,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/varsity-mesh-jersey-01-front.webp?v=1795455251"
+        },
+        {
+          "id": "mavin-v-53856791757112",
+          "source_variant_id": 53856791757112,
+          "options": {
+            "Color": "Dark Grey",
+            "Size": "L"
+          },
+          "price_egp": 650.0,
+          "compare_at_price_egp": 650.0,
+          "source_available": false,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/varsity-mesh-jersey-01-front.webp?v=1795455251"
+        },
+        {
+          "id": "mavin-v-53856791789880",
+          "source_variant_id": 53856791789880,
+          "options": {
+            "Color": "Dark Grey",
+            "Size": "XL"
+          },
+          "price_egp": 650.0,
+          "compare_at_price_egp": 650.0,
+          "source_available": false,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/varsity-mesh-jersey-01-front.webp?v=1795455251"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11028676772152",
+      "source_product_id": 11028676772152,
+      "title": "Blaze Sweatpants",
+      "category": "pants",
+      "category_ar": "بنطلون",
+      "source_product_type": "Sweatpants",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/blaze-sweatpants-black-03-angled-34.jpg?v=1795703745",
+      "source_url": "https://www.mavin-wear.com/products/blaze-washed-sweatpants",
+      "variants": [
+        {
+          "id": "mavin-v-53834907320632",
+          "source_variant_id": 53834907320632,
+          "options": {
+            "Color": "Black",
+            "Size": "S"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/blaze-sweatpants-black-03-angled-34.jpg?v=1795703745"
+        },
+        {
+          "id": "mavin-v-53834907353400",
+          "source_variant_id": 53834907353400,
+          "options": {
+            "Color": "Black",
+            "Size": "M"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 1,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/blaze-sweatpants-black-03-angled-34.jpg?v=1795703745"
+        },
+        {
+          "id": "mavin-v-53834907386168",
+          "source_variant_id": 53834907386168,
+          "options": {
+            "Color": "Black",
+            "Size": "L"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 7,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/blaze-sweatpants-black-03-angled-34.jpg?v=1795703745"
+        },
+        {
+          "id": "mavin-v-53834907418936",
+          "source_variant_id": 53834907418936,
+          "options": {
+            "Color": "Black",
+            "Size": "XL"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 2,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/blaze-sweatpants-black-03-angled-34.jpg?v=1795703745"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11022658568504",
+      "source_product_id": 11022658568504,
+      "title": "Essential Stripe Sweatpants",
+      "category": "pants",
+      "category_ar": "بنطلون",
+      "source_product_type": "Pants",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/essential-stripe-sweatpants-black-x-grey-v2-02.jpg?v=1796065881",
+      "source_url": "https://www.mavin-wear.com/products/terry-stripe-sweatpants",
+      "variants": [
+        {
+          "id": "mavin-v-53811103433016",
+          "source_variant_id": 53811103433016,
+          "options": {
+            "Color": "Black x Grey",
+            "Size": "S"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 2,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/essential-stripe-sweatpants-black-x-grey-v2-01.jpg?v=1796065881"
+        },
+        {
+          "id": "mavin-v-53811103465784",
+          "source_variant_id": 53811103465784,
+          "options": {
+            "Color": "Black x Grey",
+            "Size": "M"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 11,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/essential-stripe-sweatpants-black-x-grey-v2-01.jpg?v=1796065881"
+        },
+        {
+          "id": "mavin-v-53811103498552",
+          "source_variant_id": 53811103498552,
+          "options": {
+            "Color": "Black x Grey",
+            "Size": "L"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 6,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/essential-stripe-sweatpants-black-x-grey-v2-01.jpg?v=1796065881"
+        },
+        {
+          "id": "mavin-v-53811103531320",
+          "source_variant_id": 53811103531320,
+          "options": {
+            "Color": "Black x Grey",
+            "Size": "XL"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 11,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/essential-stripe-sweatpants-black-x-grey-v2-01.jpg?v=1796065881"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11022654964024",
+      "source_product_id": 11022654964024,
+      "title": "Emblem Rogue Hoodie",
+      "category": "hoodie",
+      "category_ar": "هودي",
+      "source_product_type": "Hoodie",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/emblem-washed-hoodie-black-04-back-34.jpg?v=1795703809",
+      "source_url": "https://www.mavin-wear.com/products/emblem-washed-hoodie",
+      "variants": [
+        {
+          "id": "mavin-v-53811095732536",
+          "source_variant_id": 53811095732536,
+          "options": {
+            "Color": "Black",
+            "Size": "S"
+          },
+          "price_egp": 981.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 12,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/emblem-washed-hoodie-black-03-angled-34.jpg?v=1795703809"
+        },
+        {
+          "id": "mavin-v-53811095765304",
+          "source_variant_id": 53811095765304,
+          "options": {
+            "Color": "Black",
+            "Size": "M"
+          },
+          "price_egp": 981.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 5,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/emblem-washed-hoodie-black-03-angled-34.jpg?v=1795703809"
+        },
+        {
+          "id": "mavin-v-53811095798072",
+          "source_variant_id": 53811095798072,
+          "options": {
+            "Color": "Black",
+            "Size": "L"
+          },
+          "price_egp": 981.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 3,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/emblem-washed-hoodie-black-03-angled-34.jpg?v=1795703809"
+        },
+        {
+          "id": "mavin-v-53811095830840",
+          "source_variant_id": 53811095830840,
+          "options": {
+            "Color": "Black",
+            "Size": "XL"
+          },
+          "price_egp": 981.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": false,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/emblem-washed-hoodie-black-03-angled-34.jpg?v=1795703809"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11022661583160",
+      "source_product_id": 11022661583160,
+      "title": "Stealth Sweatpants",
+      "category": "pants",
+      "category_ar": "بنطلون",
+      "source_product_type": "Pants",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-sweatpants-grey-x-sky-blue-02-angled-34.jpg?v=1795703862",
+      "source_url": "https://www.mavin-wear.com/products/stealth-terry-sweatpants-1",
+      "variants": [
+        {
+          "id": "mavin-v-53811110674744",
+          "source_variant_id": 53811110674744,
+          "options": {
+            "Color": "Grey x Sky Blue",
+            "Size": "S"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 2,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-sweatpants-grey-x-sky-blue-02-angled-34.jpg?v=1795703862"
+        },
+        {
+          "id": "mavin-v-53811110707512",
+          "source_variant_id": 53811110707512,
+          "options": {
+            "Color": "Grey x Sky Blue",
+            "Size": "M"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 1,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-sweatpants-grey-x-sky-blue-02-angled-34.jpg?v=1795703862"
+        },
+        {
+          "id": "mavin-v-53811110740280",
+          "source_variant_id": 53811110740280,
+          "options": {
+            "Color": "Grey x Sky Blue",
+            "Size": "L"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 3,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-sweatpants-grey-x-sky-blue-02-angled-34.jpg?v=1795703862"
+        },
+        {
+          "id": "mavin-v-53811110773048",
+          "source_variant_id": 53811110773048,
+          "options": {
+            "Color": "Grey x Sky Blue",
+            "Size": "XL"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 12,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-sweatpants-grey-x-sky-blue-02-angled-34.jpg?v=1795703862"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11022654996792",
+      "source_product_id": 11022654996792,
+      "title": "Motion Hoodie",
+      "category": "hoodie",
+      "category_ar": "هودي",
+      "source_product_type": "Hoodie",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/motion-hoodie-black-03-angled-34.jpg?v=1795703810",
+      "source_url": "https://www.mavin-wear.com/products/motion-hoodie",
+      "variants": [
+        {
+          "id": "mavin-v-53811095863608",
+          "source_variant_id": 53811095863608,
+          "options": {
+            "Color": "Black",
+            "Size": "S"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 1,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/motion-hoodie-black-01-front-34.jpg?v=1795703810"
+        },
+        {
+          "id": "mavin-v-53811095896376",
+          "source_variant_id": 53811095896376,
+          "options": {
+            "Color": "Black",
+            "Size": "M"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 0,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/motion-hoodie-black-01-front-34.jpg?v=1795703810"
+        },
+        {
+          "id": "mavin-v-53811095929144",
+          "source_variant_id": 53811095929144,
+          "options": {
+            "Color": "Black",
+            "Size": "L"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 3,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/motion-hoodie-black-01-front-34.jpg?v=1795703810"
+        },
+        {
+          "id": "mavin-v-53811095961912",
+          "source_variant_id": 53811095961912,
+          "options": {
+            "Color": "Black",
+            "Size": "XL"
+          },
+          "price_egp": 1090.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 3,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/motion-hoodie-black-01-front-34.jpg?v=1795703810"
+        }
+      ]
+    },
+    {
+      "id": "mavin-p-11022670135608",
+      "source_product_id": 11022670135608,
+      "title": "Stealth Sweatpants",
+      "category": "pants",
+      "category_ar": "بنطلون",
+      "source_product_type": "Pants",
+      "fit_inferred": null,
+      "season_inferred": "winter",
+      "tags": [
+        "WW27"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-terry-sweatpants-black-x-sky-blue-02-angled-34.jpg?v=1795703908",
+      "source_url": "https://www.mavin-wear.com/products/stealth-terry-sweatpants-5",
+      "variants": [
+        {
+          "id": "mavin-v-53811119685944",
+          "source_variant_id": 53811119685944,
+          "options": {
+            "Color": "Black x Sky Blue",
+            "Size": "S"
+          },
+          "price_egp": 981.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 3,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-terry-sweatpants-black-x-sky-blue-02-angled-34.jpg?v=1795703908"
+        },
+        {
+          "id": "mavin-v-53811119718712",
+          "source_variant_id": 53811119718712,
+          "options": {
+            "Color": "Black x Sky Blue",
+            "Size": "M"
+          },
+          "price_egp": 981.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 2,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-terry-sweatpants-black-x-sky-blue-02-angled-34.jpg?v=1795703908"
+        },
+        {
+          "id": "mavin-v-53811119751480",
+          "source_variant_id": 53811119751480,
+          "options": {
+            "Color": "Black x Sky Blue",
+            "Size": "L"
+          },
+          "price_egp": 981.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 1,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-terry-sweatpants-black-x-sky-blue-02-angled-34.jpg?v=1795703908"
+        },
+        {
+          "id": "mavin-v-53811119784248",
+          "source_variant_id": 53811119784248,
+          "options": {
+            "Color": "Black x Sky Blue",
+            "Size": "XL"
+          },
+          "price_egp": 981.0,
+          "compare_at_price_egp": 1090.0,
+          "source_available": true,
+          "mock_stock": 7,
+          "image_url": "https://cdn.shopify.com/s/files/1/0774/5332/8696/files/stealth-terry-sweatpants-black-x-sky-blue-02-angled-34.jpg?v=1795703908"
+        }
+      ]
+    }
+  ]
+}
