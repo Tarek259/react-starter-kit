@@ -1,0 +1,26 @@
+{
+  "name": "ai-sales-mdp-stg-worker",
+  "main": "worker.ts",
+  "compatibility_date": "2025-04-01",
+  "workers_dev": true,
+  "d1_databases": [
+    { "binding": "REGISTRY", "database_name": "ai-sales-mdp-stg-registry", "database_id": "f5c986ca-1412-4639-b6fe-f5f391aa8012" },
+    { "binding": "TENANT_A", "database_name": "ai-sales-mdp-stg-a", "database_id": "c04a7699-1254-4562-88d1-19549bf89073" },
+    { "binding": "TENANT_B", "database_name": "ai-sales-mdp-stg-b", "database_id": "81d2445f-eac9-4381-b3eb-66693721d637" }
+  ],
+  "r2_buckets": [
+    { "binding": "KNOWLEDGE_BUCKET", "bucket_name": "ai-sales-mdp-stg-knowledge" }
+  ],
+  "queues": {
+    "producers": [
+      { "binding": "KNOWLEDGE_QUEUE", "queue": "ai-sales-mdp-stg-knowledge" }
+    ],
+    "consumers": [
+      { "queue": "ai-sales-mdp-stg-knowledge", "max_batch_size": 5, "max_retries": 3 }
+    ]
+  },
+  "ai": { "binding": "AI" },
+  "vectorize": [
+    { "binding": "VECTORS", "index_name": "ai-sales-mdp-stg-knowledge" }
+  ]
+}

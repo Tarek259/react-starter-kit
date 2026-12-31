@@ -23,3 +23,13 @@ POST a document ID to /v1/knowledge/retry or /v1/knowledge/delete with knowledge
 Without AI and VECTORS bindings, search uses a bounded-result SQL substring query. With both configured, indexing and search use BGE-M3 embeddings and the store namespace in Vectorize. Existing documents indexed in lexical mode need reindexing before switching to vectors. Configure the Vectorize index dimensions to match the model. Semantic search and live Cloudflare bindings remain unverified in this local test. Deletion tombstones the document in D1 and requests deletion of its vector IDs. A concurrent indexer checks the tombstone after writing and requests cleanup again. Vectorize mutations are asynchronous; monitor and reconcile deletion completion in production.
 
 The worker currently supports text documents up to 32 KiB. PDF extraction, versioned updates, production session issuance, durable queue recovery and deployment configuration remain to be implemented.
+
+## Cloudflare staging
+
+The isolated staging deployment uses wrangler.staging.jsonc. Run the remote smoke test from the repository root with an authorized Wrangler login:
+
+~~~sh
+python3 services/sales-worker/staging-smoke.py
+~~~
+
+The test creates temporary synthetic organizations and sessions in the staging registry, uploads a synthetic Arabic document, waits for semantic retrieval, checks cross-tenant isolation, deletes the document and checks Vectorize by ID. It removes the temporary registry records afterward. The test uses remote Cloudflare resources and may incur usage charges.
