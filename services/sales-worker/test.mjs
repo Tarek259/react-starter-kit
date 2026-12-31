@@ -20,6 +20,11 @@ const runtime = new Miniflare({
 });
 const hash = (token) => createHash("sha256").update(token).digest("hex");
 try {
+  const home = await runtime.dispatchFetch("http://local/");
+  assert.equal(home.status, 200);
+  assert.match(await home.text(), /AI Sales Worker/);
+  const health = await runtime.dispatchFetch("http://local/health");
+  assert.deepEqual(await health.json(), { status: "ok", service: "ai-sales-worker" });
   const registry = await runtime.getD1Database("REGISTRY");
   const a = await runtime.getD1Database("TENANT_A");
   const b = await runtime.getD1Database("TENANT_B");

@@ -35,6 +35,22 @@ export default {
   },
   async fetch(request: Request, env: Environment): Promise<Response> {
     const path = new URL(request.url).pathname;
+    if (request.method === "GET" && path === "/health") {
+      return Response.json({ status: "ok", service: "ai-sales-worker" });
+    }
+    if (request.method === "GET" && path === "/") {
+      return new Response(`<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Sales Worker</title></head>
+<body><main><h1>AI Sales Worker</h1><p>Staging API is running.</p>
+<p><a href="/health">Health endpoint</a></p>
+<h2>API routes</h2><ul>
+<li>GET /v1/catalog</li><li>POST /v1/quotes</li>
+<li>POST /v1/knowledge</li><li>POST /v1/knowledge/search</li>
+</ul><p>API routes require an authorized bearer session.</p></main></body></html>`, {
+        headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store" },
+      });
+    }
     if (!((path === "/v1/catalog" && request.method === "GET") ||
       (path === "/v1/quotes" && request.method === "POST") ||
       (["/v1/knowledge", "/v1/knowledge/search", "/v1/knowledge/retry", "/v1/knowledge/delete"].includes(path) && request.method === "POST"))) return reply("NOT_FOUND", 404);
